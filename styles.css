@@ -51,3 +51,6 @@
 .case-pending{border-top-color:#987951}
 .case-access{background:#101b26;border:1px solid #52606a}
 .case-access a{color:#f2cf90}
+
+/* Documented case visual and evidence sections */
+.portfolio-evidence{margin:26px 0;padding:20px;border:1px solid currentColor;border-radius:6px;display:grid;grid-template-columns:1fr 1fr;gap:16px 22px}.portfolio-evidence-role{grid-column:1/-1}.portfolio-evidence h3,.portfolio-gallery h3{margin:0 0 9px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:inherit}.portfolio-evidence p,.portfolio-gallery>p{margin:0;font-size:13px;line-height:1.65;color:inherit}.portfolio-gallery{margin:28px 0;display:grid;gap:14px}.portfolio-gallery figure{margin:0;min-width:0}.portfolio-gallery a{display:block;overflow:hidden;border:1px solid currentColor;border-radius:6px;background:#101822}.portfolio-gallery a:focus-visible{outline:3px solid #78a9ff;outline-offset:3px}.portfolio-gallery img{display:block;width:100%;height:auto;object-fit:contain}.portfolio-gallery figcaption{font-size:11px;line-height:1.5;margin:7px 0 0}.portfolio-visual-cover img{object-fit:contain!important;background:#101822}@media(max-width:620px){.portfolio-evidence{grid-template-columns:1fr;padding:15px;gap:15px}.portfolio-evidence-role{grid-column:auto}}

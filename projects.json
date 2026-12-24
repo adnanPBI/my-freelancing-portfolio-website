@@ -79,16 +79,26 @@
     "id": "sharepoint-delete-protection",
     "title": "SharePoint Delete Protection",
     "category": "Enterprise & ERP",
-    "summary": "SharePoint document deletion-protection and governance architecture for safer information operations.",
+    "summary": "SharePoint governance architecture for document-specific deletion approval and auditable authorization.",
     "stack": [
-      "Microsoft 365",
       "SharePoint",
-      "Governance"
+      "SPFx",
+      "Microsoft Graph",
+      "Entra"
     ],
     "stage": "Architecture",
     "featured": false,
-    "challenge": "SharePoint document deletion-protection and governance architecture for safer information operations.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "challenge": "Protect critical documents from unauthorized deletion while preserving normal editing and upload workflows.",
+    "approach": "Designed a one-time, user/document-bound authorization workflow using SPFx, restricted permissions, Microsoft Graph and Entra access controls, with audit logging and acceptance checks.",
+    "role": "Microsoft 365 solution architect",
+    "evidence": "Architecture and acceptance scenarios for approved, invalid, expired and reused codes were documented.",
+    "limitations": "Architecture only; no SharePoint tenant deployment or live authorization acceptance is claimed.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/sharepoint-delete-protection-01.jpg",
+        "caption": "Deletion approval and governance concept"
+      }
+    ]
   },
   {
     "id": "cleaning-operations-platform",
@@ -401,31 +411,64 @@
     "id": "android-control-center",
     "title": "Android Control Center",
     "category": "Mobile & Cross-platform",
-    "summary": "System-style Android control and utility interface explorations.",
+    "summary": "Android device-control center source package for owner-authorized ADB testing and repeatable device workflows.",
     "stack": [
-      "Android",
-      "Kotlin",
-      "Mobile UI"
+      "C#",
+      "WPF",
+      ".NET",
+      "ADB",
+      "SQLite"
     ],
     "stage": "Prototype",
     "featured": false,
-    "challenge": "System-style Android control and utility interface explorations.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "challenge": "Coordinate authorized devices in a single desktop workspace without losing queued work after interruptions.",
+    "approach": "Prepared a WPF/.NET prototype with device discovery, screen preview, user-controlled navigation, durable SQLite job queues and per-device retries.",
+    "role": "Desktop and Android automation developer",
+    "evidence": "The saved package documents a ten-device grid and persistence/recovery test fixtures.",
+    "limitations": "Native Windows compilation and physical five-/ten-device acceptance were not completed.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/android-control-center-01.jpg",
+        "caption": "Local scanning workflow"
+      }
+    ]
   },
   {
     "id": "kotlin-email-client",
     "title": "Kotlin Email Client",
     "category": "Mobile & Cross-platform",
-    "summary": "Android email-client work built around native Kotlin app patterns.",
+    "summary": "Android email module review and scaffold for consent-based provider integration and local synchronization.",
     "stack": [
       "Kotlin",
       "Android",
-      "Email"
+      "Room",
+      "WorkManager",
+      "Retrofit"
     ],
-    "stage": "Implementation",
+    "stage": "Technical review",
     "featured": false,
-    "challenge": "Android email-client work built around native Kotlin app patterns.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "challenge": "Design provider-aware account onboarding and resilient email synchronization with explicit permission and privacy boundaries.",
+    "approach": "Reviewed a Kotlin module using OAuth for supported providers, IMAP configurations, Room, encrypted secrets, WorkManager and controlled API uploads; identified gaps in onboarding and consent.",
+    "role": "Android Kotlin developer",
+    "evidence": "Review findings, proposed integration boundaries and acceptance checklist are documented.",
+    "limitations": "Independent Android compilation and physical-device synchronization acceptance were not recorded.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/kotlin-email-client-01.png",
+        "caption": "Authorized account onboarding"
+      },
+      {
+        "src": "/assets/case-studies/kotlin-email-client-02.png",
+        "caption": "Proposed synchronization architecture"
+      },
+      {
+        "src": "/assets/case-studies/kotlin-email-client-03.png",
+        "caption": "Review and acceptance checklist"
+      },
+      {
+        "src": "/assets/case-studies/kotlin-email-client-04.png"
+      }
+    ]
   },
   {
     "id": "android-sms-forwarding",
@@ -523,62 +566,105 @@
     "id": "programming-commander-mcp",
     "title": "Programming Commander MCP",
     "category": "Desktop & Security",
-    "summary": "Desktop programming and system tool connector with 41 Windows tools described in project history.",
+    "summary": "Self-hosted MCP programming tools for authorized Windows development workflows, with installer and documentation.",
     "stack": [
       "MCP",
-      "Windows",
-      "Automation",
-      "Node.js"
+      "Node.js",
+      "PowerShell",
+      "Windows"
     ],
     "stage": "Implementation",
     "featured": false,
-    "challenge": "Desktop programming and system tool connector with 41 Windows tools described in project history.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "challenge": "Give development assistants a controlled interface to local project files and developer tools while preserving explicit access boundaries.",
+    "approach": "Prepared a Windows Commander implementation with documented file, search, terminal, Git, process and PowerShell integration capabilities.",
+    "role": "MCP server and automation developer",
+    "evidence": "The saved project record reports 41 tools and 9 passing offline tests.",
+    "limitations": "Remote ChatGPT discovery and Windows-native acceptance remain separate validation steps.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/programming-commander-mcp-01.jpg",
+        "caption": "Development tool console"
+      }
+    ]
   },
   {
     "id": "windows-endpoint-dlp-agent",
     "title": "Windows Endpoint DLP Agent",
     "category": "Desktop & Security",
-    "summary": "Endpoint monitoring and data loss prevention client architecture for Windows environments.",
+    "summary": "Local-only Windows data-loss-prevention research prototype with configurable policy and review workflow.",
     "stack": [
+      "C#",
+      ".NET",
       "Windows",
-      "Security",
-      "Endpoint agents"
+      "Security"
     ],
     "stage": "Implementation",
     "featured": false,
-    "challenge": "Endpoint monitoring and data loss prevention client architecture for Windows environments.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "challenge": "Identify potential sensitive-data sharing in supported user interfaces without claiming universal prevention across Windows.",
+    "approach": "Prepared a C#/.NET security research prototype with accessible composer inspection, cooperative attachment scanning, configurable policy and regression fixtures. Intended for authorized environments only.",
+    "role": "Windows security engineer",
+    "evidence": "Documented local research-prototype and regression test scope.",
+    "limitations": "Not a deployed enterprise DLP system; prevention across arbitrary applications is not guaranteed.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/windows-endpoint-dlp-agent-01.jpg",
+        "caption": "Endpoint policy and incident-view concept"
+      }
+    ]
   },
   {
     "id": "privacyscanner-desktop",
     "title": "PrivacyScanner Desktop",
     "category": "Desktop & Security",
-    "summary": "Desktop privacy-audit source package focused on local security inspection; deployment not verified.",
+    "summary": "PrivacyScanner local sensitive-content audit tool with configurable rules and reviewable reports.",
     "stack": [
-      "Desktop app",
+      "Python",
+      "Desktop",
       "Privacy",
       "Security"
     ],
     "stage": "Implementation",
     "featured": false,
-    "challenge": "Desktop privacy-audit source package focused on local security inspection; deployment not verified.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "challenge": "Help authorized users identify potentially sensitive content without silently exporting or altering source files.",
+    "approach": "Prepared local scanning, configurable rules, privacy-handling guidance, validation fixtures and installation documentation. The illustrated workflow includes manual findings review before export.",
+    "role": "Security application developer",
+    "evidence": "Source packages and milestone reports are documented in the project record.",
+    "limitations": "Final signed installation, real client-wide performance and production rollout require independent validation.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/privacyscanner-desktop-01.png",
+        "caption": "Privacy inspection and review"
+      },
+      {
+        "src": "/assets/case-studies/privacyscanner-desktop-02.png",
+        "caption": "HR modules and workflow"
+      }
+    ]
   },
   {
     "id": "windows-ram-controller",
     "title": "Windows RAM Controller",
     "category": "Desktop & Security",
-    "summary": "Memory-management desktop utility with 218 reported simulator self-tests.",
+    "summary": "Windows .NET 8 systems and route-planning research prototype evaluated with an authorized local simulator.",
     "stack": [
-      "Windows",
-      "Process control",
+      "C#",
+      ".NET 8",
+      "Win32",
       "Testing"
     ],
     "stage": "Implementation",
     "featured": false,
-    "challenge": "Memory-management desktop utility with 218 reported simulator self-tests.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "challenge": "Design a repeatable test environment for process-state inspection and planning under changing simulated conditions.",
+    "approach": "Prepared an isolated Win32 FakeTarget simulator with a .NET controller, route planning and recovery test harness. The work is limited to authorized test processes.",
+    "role": "Windows systems developer",
+    "evidence": "The project record reports 218 simulator self-tests and repeated local integration runs.",
+    "limitations": "Third-party process integration and supervised network-disconnection acceptance were not verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/windows-ram-controller-01.jpg",
+        "caption": "Authorized local simulator interface concept"
+      }
+    ]
   },
   {
     "id": "windows-process-controller",
@@ -599,30 +685,51 @@
     "id": "soundping-tray-notifier",
     "title": "SoundPing Tray Notifier",
     "category": "Desktop & Security",
-    "summary": "Windows service notification utility with custom MP3/WAV alerts and tray behavior.",
+    "summary": "Windows tray notifier for configurable Discord and Telegram message sounds.",
     "stack": [
-      "Windows",
-      "Tray app",
-      "Audio events"
+      "C#",
+      ".NET",
+      "Discord",
+      "Telegram"
     ],
     "stage": "Implementation",
     "featured": false,
-    "challenge": "Windows service notification utility with custom MP3/WAV alerts and tray behavior.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "challenge": "Allow a user to distinguish incoming message sources and control alert behavior without keeping a full client window open.",
+    "approach": "Prepared a C#/.NET tray application with independent MP3/WAV alerts, volume settings, deduplication, secure configuration and autostart. Discord scope is bot-visible messages; Telegram uses authorized access.",
+    "role": "Windows .NET developer",
+    "evidence": "Documented self-contained release-candidate builds and offline regression runs.",
+    "limitations": "Real message latency, broader client coverage and trusted signing remain unverified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/soundping-tray-notifier-01.jpg",
+        "caption": "Message notification settings"
+      }
+    ]
   },
   {
     "id": "stackdeck-developer-utility",
     "title": "StackDeck Developer Utility",
     "category": "Desktop & Security",
-    "summary": "Developer-focused utility workspace and application workflow exploration.",
+    "summary": "StackDeck desktop release work for Hyper-V and container-management workflows.",
     "stack": [
-      "Developer tools",
-      "Desktop UX"
+      "Rust",
+      "Hyper-V",
+      "Windows",
+      "Containers"
     ],
     "stage": "Prototype",
     "featured": false,
-    "challenge": "Developer-focused utility workspace and application workflow exploration.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "challenge": "Provide a coherent developer interface for virtual machines, stacks, backup and recovery while keeping release verification explicit.",
+    "approach": "Prepared Hyper-V VM lifecycle, cloud-init, backup/recovery, Rust and frontend implementation slices, plus MSI/NSIS release packaging.",
+    "role": "Windows desktop and Rust engineer",
+    "evidence": "Project reports record 26 focused tests and 113 Rust/frontend tests in documented stages.",
+    "limitations": "Guest networking, SSH, Compose recovery, trusted signing and production upgrade acceptance remain pending.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/stackdeck-developer-utility-01.jpg",
+        "caption": "Hyper-V and container workspace"
+      }
+    ]
   },
   {
     "id": "streaming-audio-player",
@@ -938,16 +1045,31 @@
     "id": "enterprise-hr-technology-strategy",
     "title": "Enterprise HR Technology Strategy",
     "category": "Architecture & Audits",
-    "summary": "Stack recommendation and architecture decisions for a growing HR product.",
+    "summary": "Modern modular HR platform architecture and phased technology recommendation.",
     "stack": [
-      "Technology strategy",
-      "Security",
-      "HR"
+      "React",
+      "ASP.NET Core",
+      "PostgreSQL",
+      "Redis",
+      "OpenTelemetry"
     ],
     "stage": "Architecture",
     "featured": false,
-    "challenge": "Stack recommendation and architecture decisions for a growing HR product.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "challenge": "Select a scalable foundation for employee-facing systems, identity, transactional data and auditable operations.",
+    "approach": "Recommended Next.js/React/TypeScript, ASP.NET Core, PostgreSQL, Redis, object storage, Hangfire, Docker, OpenTelemetry and automated testing, with modular identity and data boundaries.",
+    "role": "Enterprise solution architect",
+    "evidence": "Technology strategy and proposed architecture are documented; the visual frames explain layers and candidate modules.",
+    "limitations": "Technical recommendation only, not an implemented or deployed HR product.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/enterprise-hr-technology-strategy-01.png",
+        "caption": "Proposed technology layers"
+      },
+      {
+        "src": "/assets/case-studies/enterprise-hr-technology-strategy-02.png",
+        "caption": "Module review scope"
+      }
+    ]
   },
   {
     "id": "ocr-technical-selection-study",
