@@ -9,14 +9,15 @@ const load=(p)=>fs.readFileSync(path.join(root,p),'utf8');
 
 test('entire categorized portfolio and artwork are present',()=>{
   const projects=JSON.parse(load('projects.json'));
-  assert.equal(projects.length,59);
-  assert.equal(new Set(projects.map(p=>p.id)).size,59);
+  assert.equal(projects.length,80);
+  assert.equal(new Set(projects.map(p=>p.id)).size,80);
   assert.equal(new Set(projects.map(p=>p.category)).size,9);
   for(const p of projects){
     assert.ok(p.title && p.summary && p.approach && p.challenge && p.stage, p.id);
-    const cover=path.join(root,'assets',`cover-${p.id}.svg`);
+    const visual=p.visuals?.[0]?.src;
+    const cover=visual?path.join(root,visual):path.join(root,'assets',`cover-${p.id}.svg`);
     assert.ok(fs.existsSync(cover),`Missing project artwork for ${p.id}`);
-    assert.match(fs.readFileSync(cover,'utf8'),/<svg\b/);
+    if(cover.endsWith('.svg'))assert.match(fs.readFileSync(cover,'utf8'),/<svg\b/);
   }
 });
 
@@ -68,7 +69,7 @@ test('GazeSpace Studio has a unique, evidence-backed case file in both themes',(
 
 test('GazeSpace belongs to the Value Added category, not README prose',()=>{
   const projects=JSON.parse(load('projects.json'));
-  assert.equal(projects.filter(p=>p.category==='Value Added Projects').length,1);
+  assert.equal(projects.filter(p=>p.category==='Value Added Projects').length,7);
   const project=projects.find(p=>p.id==='eye-gaze-calibration-system');
   assert.equal(project.category,'Value Added Projects');
   assert.equal(project.link,'https://github.com/'+['ad','nanPBI'].join('')+'/gazespace-studio');

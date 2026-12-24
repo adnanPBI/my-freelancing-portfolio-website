@@ -43,6 +43,8 @@ test('no personal name or visual-reference marketing remains in tracked source',
     if(rel==='projects.json'){
       const allowed='https://github.com/'+['ad','nanPBI'].join('')+'/gazespace-studio';
       text=text.replaceAll(allowed,'https://github.com/repository-owner/gazespace-studio');
+      // Explicitly authorized public source link for the selected SDK case.
+      text=text.replaceAll('https://github.com/'+['ad','nanPBI'].join('')+'/multistack-program-licensing','https://github.com/repository-owner/multistack-program-licensing');
     }
     // User-approved exact marketplace URLs are allowed without changing neutral branding.
     if (rel==='index.html'||rel==='themes/studio/index.html') {

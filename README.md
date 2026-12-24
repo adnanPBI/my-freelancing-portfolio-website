@@ -1,6 +1,6 @@
 # Engineering Portfolio — Multiple Themes
 
-A full-stack, responsive portfolio showcasing **59 project dossiers across nine engineering disciplines**. Two original visual presentations can be switched without changing content.
+A full-stack, responsive portfolio showcasing **80 project dossiers across eight engineering disciplines and the Value Added showcase**. Two original visual presentations can be switched without changing content.
 
 ## Available themes
 
@@ -18,7 +18,7 @@ Both provide the same project index, filtering, search, category browsing, proje
 | `themes/manifest.json` | Registry of available presentations |
 | `themes/switcher.*` | Shared accessible theme selector |
 | `themes/preference.js` | Redirect to any previously selected registered theme |
-| `projects.json` | Single source of truth for all 59 cases |
+| `projects.json` | Single source of truth for all 80 cases |
 | `assets/` | Shared illustrations, favicon, hero art and social image |
 | `server.js` | HTTP server and SQLite inquiry API |
 | `admin.html`, `admin.js` | Protected inbox admin client |

@@ -1,5 +1,164 @@
 [
   {
+    "id": "barkindex-cctv",
+    "title": "BarkIndex | CCTV Clip Review",
+    "category": "Value Added Projects",
+    "summary": "Local CCTV clip extraction and indexing prototype with timestamp reconciliation, manual review, context buffers and auditable MP4/CSV/XLSX delivery.",
+    "stack": [
+      "Python",
+      "FFmpeg",
+      "SQLite",
+      "OpenCV"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Review timestamped events without altering recordings or mistaking unrelated noise for verified activity.",
+    "approach": "Imports logs, maps recordings, corrects time offsets, merges close incidents and exports clips. Original report: 12 automated tests, two synthetic MP4 exports; client footage, browser playback, Windows and real audio classification unverified.",
+    "role": "Prototype engineering / video processing",
+    "evidence": "12 offline automated tests and two synthetic MP4 exports documented.",
+    "limitations": "Client CCTV footage, browser playback, Windows runtime and real audio-event classification remain unverified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/barkindex-cctv-ui-concept.svg",
+        "caption": "BarkIndex — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "rust-licensekit",
+    "title": "LicenseKit | Rust Licensing SDK",
+    "category": "Value Added Projects",
+    "summary": "Cross-platform signed-license SDK with offline validation and managed activation, with native and host-language integration.",
+    "stack": [
+      "Rust",
+      "C ABI",
+      "Python",
+      "C#",
+      "GitHub Actions"
+    ],
+    "stage": "Implementation",
+    "featured": false,
+    "challenge": "Preserve a single licensing core across target platforms, secure storage and activation modes.",
+    "approach": "Rust/C-ABI core, hybrid bindings, signed offline licences and managed activation. PRs #1 and #2 merged; final PR #2 post-merge workflow 7/7. Production host hardening, physical secure-storage, code signing and security audit remain pending.",
+    "role": "SDK engineering / cross-platform validation",
+    "evidence": "PRs #1 and #2 merged; final PR #2 post-merge workflow 7/7 documented.",
+    "limitations": "Production host hardening, physical secure-storage validation, code signing and security audit not complete.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/rust-licensekit-ui-concept.svg",
+        "caption": "LicenseKit — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ],
+    "link": "https://github.com/adnanPBI/multistack-program-licensing",
+    "repositoryAccess": "public"
+  },
+  {
+    "id": "occludetrack-video",
+    "title": "OccludeTrack | Video Tracking",
+    "category": "Value Added Projects",
+    "summary": "CPU-based generic video object tracking and mask-overlay prototype, validated on synthetic geometry.",
+    "stack": [
+      "Python",
+      "OpenCV",
+      "FFmpeg",
+      "Kalman filtering"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Maintain object association through temporary occlusion while exposing prediction uncertainty.",
+    "approach": "GrabCut, optical flow, Kalman prediction, appearance re-identification, editable keyframes and FFmpeg exports. Original report: 10 tests and synthetic 75-frame video with reacquisition. Pretrained model inference and real footage accuracy are unverified.",
+    "role": "Computer vision prototype engineering",
+    "evidence": "10 automated checks and a synthetic 75-frame sequence with reacquisition documented.",
+    "limitations": "Pretrained model inference, real footage and measured tracking accuracy unverified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/occludetrack-video-ui-concept.svg",
+        "caption": "OccludeTrack — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "remotelink-android",
+    "title": "RemoteLink | Android Prototype",
+    "category": "Value Added Projects",
+    "summary": "Owner-authorized Android remote assistance prototype with visible capture consent and native media pipeline.",
+    "stack": [
+      "Kotlin",
+      "C++",
+      "Android",
+      "WebRTC"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Provide a secure, explicitly approved remote assistance session between two devices.",
+    "approach": "Native Kotlin/C++ Android prototypes with MediaProjection and test instrumentation. v0.3 launched on an authorized physical phone; v0.3.1 offline builds passed, but end-to-end two-phone streaming, latency, authentication and sustained FPS remain unverified.",
+    "role": "Android prototype engineering",
+    "evidence": "Development build launched on authorized physical phone; v0.3.1 offline builds passed checks.",
+    "limitations": "End-to-end two-phone live stream, final peer authentication and sustained performance remain unverified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/remotelink-android-ui-concept.svg",
+        "caption": "RemoteLink — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "formafind-mcp",
+    "title": "FormaFind | Furniture MCP",
+    "category": "Value Added Projects",
+    "summary": "Furniture catalog and interior-design MCP prototype with SKU search, image matching, approval-gated import and guarded integrations.",
+    "stack": [
+      "TypeScript",
+      "MCP",
+      "Node.js",
+      "SQLite",
+      "pgvector"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Connect catalog discovery, visual retrieval, private media, and automation without misleading inventory or production claims.",
+    "approach": "Local core supports 21 MCP tools and 61 regression checks; demo catalog, approval snapshots and protocol smoke passed. Actual SDK compilation, Auth0/pgvector/R2, paid AI, merchant live data and Manufact deployment await integration.",
+    "role": "MCP prototype engineering / catalog workflows",
+    "evidence": "21 MCP tools, 61 local checks and protocol smoke reported on the demo catalog.",
+    "limitations": "Live mcp-use SDK, Auth0, pgvector, storage, merchant data, paid AI and marketplace deployment remain pending.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/formafind-mcp-ui-concept.svg",
+        "caption": "FormaFind — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "salon-react-native",
+    "title": "Salon Booking | React Native",
+    "category": "Value Added Projects",
+    "summary": "Four-screen salon appointment prototype with duration-aware availability, adaptive slot selection and a booking summary.",
+    "stack": [
+      "React Native",
+      "Expo",
+      "TypeScript"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Keep service, stylist, date and available times consistent across a four-screen reservation flow.",
+    "approach": "Enhanced supplied React Native/Expo scaffold with search, valid service duration and stale-slot safeguards. Reported 26,131 logic checks across each of three time zones and strict core TypeScript checks. Full Jest, native builds and live booking backend unverified.",
+    "role": "Mobile prototype engineering / availability logic",
+    "evidence": "Four-screen scaffold and 26,131 logic checks across each of three time zones documented.",
+    "limitations": "Full Jest, native iOS/Android builds and live bookings not verified; confirmation is simulated.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/salon-react-native-ui-concept.svg",
+        "caption": "Studio Reserve — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
     "id": "weaving-erp-google-sheets-sync",
     "title": "Weaving ERP & Google Sheets Sync",
     "category": "Enterprise & ERP",
@@ -1556,6 +1715,400 @@
       {
         "src": "/assets/case-studies/ocr-technical-selection-study-archive-02.png",
         "caption": "Illustrative extraction pipeline and review screen",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "apk-signing-assessment",
+    "title": "Android APK Signing Assessment",
+    "category": "Architecture & Audits",
+    "summary": "Android APK signing and update compatibility assessment for a legitimate owner-authorized workflow; no APK rebuilt.",
+    "stack": [
+      "Android",
+      "APK signing",
+      "Certificate validation"
+    ],
+    "stage": "Technical review",
+    "featured": false,
+    "challenge": "Assess package provenance, owner authorization and signing continuity before any authorized package work.",
+    "approach": "Reviewed legitimate owner signing and update compatibility considerations only. No package, authorization evidence, reverse-engineered build or signed APK was delivered.",
+    "role": "Technical assessment only",
+    "evidence": "Package signing and owner authorization considerations documented.",
+    "limitations": "No supplied package or demonstrated authorization; no APK built, reverse engineered or tested.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/apk-signing-assessment-ui-concept.svg",
+        "caption": "APK Signing — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "fieldlink-split-level-concept",
+    "title": "FIELDLINK | Split-Level Architectural Concept",
+    "category": "Web & Immersive 3D",
+    "summary": "Original split-level residence and workshop concept with dimension-controlled CAD and digital 3D assets.",
+    "stack": [
+      "CAD",
+      "DXF",
+      "GLB",
+      "Architectural visualization"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Integrate house and workshop across a 3 m split while distinguishing visualization from engineering validation.",
+    "approach": "Reported 9 DXF audits, 2 reopened GLBs, eight A3 sheets; residence 241.9 m² and workshop 299.3 m². Survey, structural and local-code approval unverified.",
+    "role": "Concept design / digital geometry",
+    "evidence": "9 DXF audits, 2 reopened GLBs and eight A3 sheets reported; illustrative section diagram.",
+    "limitations": "Site survey, structural engineering and local building-code approval not established.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/fieldlink-split-level-concept-ui-concept.svg",
+        "caption": "FIELDLINK — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "live-servo-bridge",
+    "title": "Live Servo Bridge | IoT Prototype",
+    "category": "Automation & Integrations",
+    "summary": "Eight-channel event-to-servo controller prototype with replay and simulated output.",
+    "stack": [
+      "Python",
+      "AsyncIO",
+      "SQLite",
+      "ESP32"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Avoid duplicated live-event actions and preserve distinct channel state.",
+    "approach": "30 offline tests reported, eight simulated HTTP channels verified; actual TikTok provider, physical hardware and calibration unverified.",
+    "role": "IoT simulation engineering",
+    "evidence": "30 offline tests and eight simulated HTTP channels documented.",
+    "limitations": "TikTok provider integration, physical hardware and calibration unverified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/live-servo-bridge-ui-concept.svg",
+        "caption": "Servo Bridge — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "vividstream-flutter-video",
+    "title": "VividStream | Flutter Video Foundation",
+    "category": "Mobile & Cross-platform",
+    "summary": "Cross-platform video publishing and adaptive playback foundation with local HLS backend.",
+    "stack": [
+      "Flutter",
+      "FastAPI",
+      "FFmpeg",
+      "HLS"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Support media encoding and responsive content delivery while keeping actual device and CDN acceptance separate.",
+    "approach": "6 backend tests, 360p/720p encode-decode, 4 responsive fixture checks documented. Native builds, live auth/push, CDN and store release unverified.",
+    "role": "Video application foundation",
+    "evidence": "6 backend checks, 360p/720p fixture encode–decode and 4 responsive checks documented.",
+    "limitations": "Native builds, live authentication, push, CDN and store release not established.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/vividstream-flutter-video-ui-concept.svg",
+        "caption": "VividStream — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "raceday-swiftui-points",
+    "title": "RaceDay Points | SwiftUI Scoring",
+    "category": "Mobile & Cross-platform",
+    "summary": "Read-only race-day points contest scoring with leaderboard and mocked results.",
+    "stack": [
+      "SwiftUI",
+      "Swift",
+      "URLSession",
+      "async/await"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Apply win/place and dead-heat scoring as results update, without wagering functionality.",
+    "approach": "21 core Swift tests reported, including mocked HTTP, score ranking and cache; actual Xcode build, live results feed, physical testing and TestFlight pending.",
+    "role": "SwiftUI scoring prototype",
+    "evidence": "21 core Swift tests documented, covering mocked HTTP, scoring and cache.",
+    "limitations": "Xcode build, live results feed, physical testing and TestFlight pending; no wagering functionality.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/raceday-swiftui-points-ui-concept.svg",
+        "caption": "RaceDay Points — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "image-inventory-rest-api",
+    "title": "Image-to-Inventory REST API",
+    "category": "AI & Computer Vision",
+    "summary": "Image-to-structured-inventory REST API prototype with image validation and strict response schemas.",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "HTTPX",
+      "Pydantic",
+      "Pillow"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Convert images into validated, structured object records with testable contracts.",
+    "approach": "51 mocked model tests and local HTTP smoke documented. Live provider/client images and fresh-environment browser validation remain pending.",
+    "role": "REST API / inference integration prototype",
+    "evidence": "51 mocked model tests and local HTTP smoke documented.",
+    "limitations": "Live provider inference, client images and fresh-environment browser validation pending.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/image-inventory-rest-api-ui-concept.svg",
+        "caption": "Image Inventory — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "arabic-restaurant-ordering",
+    "title": "Arabic Restaurant Ordering Integration",
+    "category": "Automation & Integrations",
+    "summary": "Local Arabic RTL restaurant ordering and dispatch prototype with mock messaging and payments adapters.",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "SQLAlchemy",
+      "HTML",
+      "JavaScript"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Coordinate order pricing, driver assignment and role access without duplicate orders.",
+    "approach": "6 backend and 4 responsive fixture checks reported; Meta API, routing, payments, actual restaurant deployment and client acceptance unverified.",
+    "role": "Restaurant ordering prototype",
+    "evidence": "6 backend and 4 responsive fixture checks reported.",
+    "limitations": "Live Meta/routing/payments integrations, actual restaurant deployment and acceptance unverified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/arabic-restaurant-ordering-ui-concept.svg",
+        "caption": "Restaurant Orders — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "reservationtrack-telegram-booking",
+    "title": "ReservationTrack | Telegram Booking",
+    "category": "Automation & Integrations",
+    "summary": "Booking reference lookup web/API demo with proposed Telegram webhook integration.",
+    "stack": [
+      "Python",
+      "Telegram API",
+      "REST",
+      "Netlify"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Handle valid, invalid, duplicate and failed booking lookups with refresh-safe responses.",
+    "approach": "Synthetic web/API lookups tested; Telegram webhook in unpublished preview. Genuine chat, production and real booking API remain unverified.",
+    "role": "Reservation lookup and bot integration prototype",
+    "evidence": "Synthetic web/API lookup tests documented; Telegram webhook exists in unpublished preview.",
+    "limitations": "Genuine Telegram chat, production service and live booking API unverified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/reservationtrack-telegram-booking-ui-concept.svg",
+        "caption": "ReservationTrack — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "aurora-pier-led-lamp-cad",
+    "title": "Aurora Pier | Parametric LED Lamp CAD",
+    "category": "Web & Immersive 3D",
+    "summary": "Parametric digital lamp model with a waterfront scene, nine print parts and seven scenic layers.",
+    "stack": [
+      "CAD",
+      "STEP",
+      "STL",
+      "3MF",
+      "DFM"
+    ],
+    "stage": "Implementation",
+    "featured": false,
+    "challenge": "Plan part separation, assembly clearance and adjustable sun position without claiming a physical print.",
+    "approach": "216 × 182 × 102 mm digital model; 10 watertight/print-bed/reimport and 5 collision checks documented. Physical slicing, print, assembly and electrical verification remain pending.",
+    "role": "Parametric CAD / digital assembly design",
+    "evidence": "216 × 182 × 102 mm digital model, 10 digital geometry/reimport checks and 5 collision checks documented.",
+    "limitations": "Physical print slicing, assembly and electrical/LED tests remain pending.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/aurora-pier-led-lamp-cad-ui-concept.svg",
+        "caption": "Aurora Pier — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "catalog-manager-json-import",
+    "title": "Catalog Manager | JSON Import",
+    "category": "Enterprise & ERP",
+    "summary": "Transactional catalog import prototype with SKU search, reviewable field changes and undo.",
+    "stack": [
+      "React",
+      "Node.js",
+      "REST",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Make catalog synchronization accountable, especially changed and duplicate SKU records.",
+    "approach": "6 HTTP/application tests using in-memory test store; actual PostgreSQL, browser, Docker and VPS remain untested.",
+    "role": "Catalog import prototype engineering",
+    "evidence": "6 HTTP/application tests reported using an in-memory test store.",
+    "limitations": "PostgreSQL, browser, Docker and VPS live validation untested.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/catalog-manager-json-import-ui-concept.svg",
+        "caption": "Catalog Manager — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "precision-retouch-studio",
+    "title": "Precision Retouch Studio",
+    "category": "AI & Computer Vision",
+    "summary": "Protected-region jewelry retouch prototype with deterministic masks, tone operations and human approval.",
+    "stack": [
+      "Python",
+      "PySide6",
+      "SAM2 adapters",
+      "VLM adapters"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Preserve jewelry details during edits and track protected-region changes.",
+    "approach": "45 tests passed, 1 desktop skipped; 54 synthetic jobs passed machine gate, zero protected pixels changed. Live VLM inference, studio data and desktop runtime not verified.",
+    "role": "Computer vision retouch prototype",
+    "evidence": "45 tests passed, 1 desktop skipped; 54 synthetic jobs passed machine gate with zero protected pixels changed.",
+    "limitations": "Real studio images, live VLM inference and desktop runtime not verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/precision-retouch-studio-ui-concept.svg",
+        "caption": "Precision Retouch — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "property-screening-pilot",
+    "title": "Property Review Intelligence Pilot",
+    "category": "AI & Computer Vision",
+    "summary": "Anonymized property review prototype with synthetic parcel data, licensed imagery checks and human approval.",
+    "stack": [
+      "Python",
+      "Computer vision",
+      "Data validation",
+      "CRM adapter"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Prevent unauthorized imagery or premature contact when reviewing possible property opportunities.",
+    "approach": "42 automated checks and 242 synthetic parcels reported; real county datasets, licensed imagery, paid AI and CRM contacting unverified.",
+    "role": "Property review workflow pilot",
+    "evidence": "42 automated checks and 242 synthetic parcel fixtures documented.",
+    "limitations": "Real county datasets, imagery licenses, paid AI and CRM contact not verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/property-screening-pilot-ui-concept.svg",
+        "caption": "Property Review — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "truckflow-delivery-tipping",
+    "title": "TruckFlow | Flutter Delivery & Tipping",
+    "category": "Mobile & Cross-platform",
+    "summary": "Freight/trucking delivery prototype with customer, driver and admin roles, tracking, delivery state and cash tips.",
+    "stack": [
+      "Flutter",
+      "Dart",
+      "FastAPI",
+      "SQLite"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Coordinate authorized delivery tasks, location history and cash bookkeeping.",
+    "approach": "5 backend integration tests passed; native builds and physical tests pending. Original food-ordering chat delivered trucking flows, not a completed menu/cart app.",
+    "role": "Freight delivery mobile prototype",
+    "evidence": "5 backend integration checks passed on reported scope.",
+    "limitations": "Native builds, physical device and live delivery testing pending; not a completed food ordering app.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/truckflow-delivery-tipping-ui-concept.svg",
+        "caption": "TruckFlow — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "frameforge-studio",
+    "title": "FrameForge Studio | AI Video Authoring",
+    "category": "AI & Computer Vision",
+    "summary": "Offline video-authoring prototype with storyboard, stable character reference and individual scene replacement.",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "FFmpeg",
+      "Provider adapters"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Reuse unchanged scene outputs, preserve character consistency and expose render-job status.",
+    "approach": "21 offline tests, two 20-scene 1080p/30fps demos, 40/40 layer recompositions and 19/20 clip reuse reported. Live providers, browser and actual rigged 3D remain unverified.",
+    "role": "Video-authoring workflow prototype",
+    "evidence": "21 offline tests; two 20-scene demo renders, 40/40 layer recompositions, 19/20 reused clips reported.",
+    "limitations": "Live providers, actual rigged 3D and browser acceptance not verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/frameforge-studio-ui-concept.svg",
+        "caption": "FrameForge Studio — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "schedulepilot-excel-agent",
+    "title": "SchedulePilot | Excel Scheduling Study",
+    "category": "Architecture & Audits",
+    "summary": "Proposed Excel reconciliation and constraint-based scheduling architecture; no working implementation claimed.",
+    "stack": [
+      "Python",
+      "pandas",
+      "openpyxl",
+      "OR-Tools",
+      "FastAPI"
+    ],
+    "stage": "Architecture",
+    "featured": false,
+    "challenge": "Model hard and soft scheduling rules and trace output to source files.",
+    "approach": "Architecture study only: proposed CP-SAT, workbook mapping, conflict handling, locked resources and traceable Excel export. No code, test or deployment evidence.",
+    "role": "Scheduling architecture study",
+    "evidence": "Proposed constraints, workbook reconciliation, locked resources and traceable export documented.",
+    "limitations": "Architecture only; no implemented code, tests or deployment evidence.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/schedulepilot-excel-agent-ui-concept.svg",
+        "caption": "SchedulePilot — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
         "kind": "concept"
       }
     ]
