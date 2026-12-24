@@ -13,7 +13,19 @@
     "stage": "In progress",
     "featured": true,
     "challenge": "Reconcile live mill activity while preserving historical identity, original records and owner-approved exceptions.",
-    "approach": "Incremental importer, source-identity conflict resolution, guarded apply, recovery checkpoints, cron instrumentation and replay verification."
+    "approach": "Incremental importer, source-identity conflict resolution, guarded apply, recovery checkpoints, cron instrumentation and replay verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/weaving-erp-google-sheets-sync-ui-concept.svg",
+        "caption": "Weaving ERP — Source reconciliation console; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/weaving-erp-google-sheets-sync-archive-01.jpg",
+        "caption": "Original technical overview diagram",
+        "kind": "diagram"
+      }
+    ]
   },
   {
     "id": "freight-cost-manager",
@@ -28,7 +40,19 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "Corporate shipping and freight-cost workflows with structured cost capture, calculation and operational views.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/freight-cost-manager-archive-01.png",
+        "caption": "Freight quote generation; illustrative costs and carrier rates",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/freight-cost-manager-archive-02.png",
+        "caption": "Freight analysis dashboard with fictional metrics",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "pharmaceutical-patient-records",
@@ -43,7 +67,19 @@
     "stage": "Architecture",
     "featured": false,
     "challenge": "Patient-record management concept covering operational data integrity, record flows and privacy constraints.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/pharmaceutical-patient-records-archive-01.png",
+        "caption": "Fictional patient dashboard; sample identities and medical values are not real",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/pharmaceutical-patient-records-archive-02.png",
+        "caption": "Fictional clinical workflow; no real patient or medical data",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "django-application-backbone",
@@ -58,7 +94,14 @@
     "stage": "Architecture",
     "featured": false,
     "challenge": "Modular Django-based backend architecture designed to grow with changing business requirements.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/django-application-backbone-ui-concept.svg",
+        "caption": "Django application backbone — Modular service foundation; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "laravel-otp-refactor",
@@ -73,7 +116,19 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "Authentication flow and one-time-password refactoring for a Laravel application.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/laravel-otp-refactor-archive-01.png",
+        "caption": "Streaming experience and OTP flow concept",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/laravel-otp-refactor-archive-02.png",
+        "caption": "Auth and rollout monitoring concept; no live metrics",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "sharepoint-delete-protection",
@@ -96,7 +151,8 @@
     "visuals": [
       {
         "src": "/assets/case-studies/sharepoint-delete-protection-01.jpg",
-        "caption": "Deletion approval and governance concept"
+        "caption": "Deletion approval and governance concept",
+        "kind": "concept"
       }
     ]
   },
@@ -114,7 +170,14 @@
     "stage": "In progress",
     "featured": true,
     "challenge": "Coordinate cleaners, administrators and recurring jobs within a role-based multilingual workflow.",
-    "approach": "Cross-platform worker app, admin-controlled scheduling, photo uploads, notifications and a production-backend hardening plan."
+    "approach": "Cross-platform worker app, admin-controlled scheduling, photo uploads, notifications and a production-backend hardening plan.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/cleaning-operations-platform-ui-concept.svg",
+        "caption": "Cleaning operations — Scheduling and workforce workspace; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "yolo-detection-v2",
@@ -130,7 +193,14 @@
     "stage": "Implementation",
     "featured": true,
     "challenge": "Establish repeatable object-detection behavior under changing inputs and model conditions.",
-    "approach": "Detection modules, deterministic synthetic test cases and validation workflows; field accuracy needs separate evaluation."
+    "approach": "Detection modules, deterministic synthetic test cases and validation workflows; field accuracy needs separate evaluation.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/yolo-detection-v2-ui-concept.svg",
+        "caption": "Object detection V2 — Object recognition demo concept; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "gcc-license-plate-recognition",
@@ -146,7 +216,14 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "Regional automatic number-plate recognition for camera-based workflows.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/gcc-license-plate-recognition-archive-01.jpg",
+        "caption": "Illustrative plate-recognition console; fictional registration values and unverified metrics",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "eye-gaze-calibration-system",
@@ -220,7 +297,14 @@
       ],
       "ciUrl": "https://github.com/adnanPBI/gazespace-studio/actions/runs/44299541968",
       "visibilityNote": "Source code and CI evidence are in a private GitHub repository; access is available by request. The illustration is conceptual, not an application screenshot."
-    }
+    },
+    "visuals": [
+      {
+        "src": "/assets/case-studies/eye-gaze-calibration-system-ui-concept.svg",
+        "caption": "GazeSpace Studio — Calibrated gaze workspace; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "invoice-ocr-with-gemma-3",
@@ -236,7 +320,14 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "Intelligent invoice extraction using OCR and Gemma-based document understanding.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/invoice-ocr-with-gemma-3-ui-concept.svg",
+        "caption": "Invoice OCR — Extraction and verification; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "arabic-legal-ocr",
@@ -251,7 +342,14 @@
     "stage": "Exploration",
     "featured": false,
     "challenge": "Arabic legal-document recognition and structured extraction workflow.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/arabic-legal-ocr-ui-concept.svg",
+        "caption": "Arabic legal OCR — Bilingual document review; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "face-redaction-pipeline",
@@ -266,7 +364,19 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "Privacy-oriented computer vision for identifying and masking faces in images or footage.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/face-redaction-pipeline-archive-01.png",
+        "caption": "Face-redaction and before/after preview concept",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/face-redaction-pipeline-archive-02.png",
+        "caption": "Review and masking timeline; displayed accuracy is illustrative",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "offline-object-detector",
@@ -281,7 +391,19 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "Local inference-focused object detection without dependence on a cloud API.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/offline-object-detector-archive-01.png",
+        "caption": "Local video detection interface concept",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/offline-object-detector-archive-02.png",
+        "caption": "Proposed release dashboard; signing and benchmark claims are illustrative",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "python-rag-backbone",
@@ -297,7 +419,19 @@
     "stage": "Architecture",
     "featured": false,
     "challenge": "Document ingestion, retrieval and answer generation patterns for a RAG-based knowledge system.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/python-rag-backbone-archive-01.png",
+        "caption": "Ingestion health and queue overview",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/python-rag-backbone-archive-02.png",
+        "caption": "Document retrieval quality and source inspection",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "offline-cuda-text-to-speech",
@@ -312,7 +446,14 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "GPU-assisted local speech generation pipeline designed for offline execution.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/offline-cuda-text-to-speech-ui-concept.svg",
+        "caption": "Offline speech studio — Local speech generation workspace; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "audio-stream-monitoring",
@@ -327,7 +468,14 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "Audio-stream observation and event-monitoring workflows.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/audio-stream-monitoring-ui-concept.svg",
+        "caption": "Stream monitor — Audio stream event review; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "aster-booking-ordering",
@@ -343,7 +491,14 @@
     "stage": "In progress",
     "featured": true,
     "challenge": "Bring browsing, selection and checkout into a short, intuitive customer journey.",
-    "approach": "App flows, cart and booking screens, backend-order integration plan and Android/iOS build validation work."
+    "approach": "App flows, cart and booking screens, backend-order integration plan and Android/iOS build validation work.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/aster-booking-ordering-ui-concept.svg",
+        "caption": "Aster booking & ordering — Discover, reserve, confirm; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "rise-bionics-3d-scan-uploader",
@@ -360,7 +515,14 @@
     "stage": "In progress",
     "featured": true,
     "challenge": "Protect large clinical scan transfers on unstable 4G while delivering usable previews quickly.",
-    "approach": "Preview-first upload, chunk resume, integrity checks, OBJ/STL planning and AWS Mumbai backend architecture."
+    "approach": "Preview-first upload, chunk resume, integrity checks, OBJ/STL planning and AWS Mumbai backend architecture.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/rise-bionics-3d-scan-uploader-ui-concept.svg",
+        "caption": "3D scan uploader — Capture and resumable delivery; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "meridian-risk-mobile-app",
@@ -375,7 +537,19 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "High-fidelity mobile risk-management UI with interactive React/Vite screens.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/meridian-risk-mobile-app-archive-01.png",
+        "caption": "Risk-management mobile experience",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/meridian-risk-mobile-app-archive-02.png",
+        "caption": "Illustrative incident-response dashboard; sample risk data",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "giving-local-marketplace",
@@ -390,7 +564,19 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "Cross-platform donation and community marketplace app workflows.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/giving-local-marketplace-archive-01.png",
+        "caption": "Marketplace discovery and reservation concept",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/giving-local-marketplace-archive-02.png",
+        "caption": "Fictional listings and exchange workflow",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "android-family-tracker",
@@ -405,7 +591,14 @@
     "stage": "Prototype",
     "featured": false,
     "challenge": "Family coordination and location-sharing app work with mobile privacy considerations.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/android-family-tracker-ui-concept.svg",
+        "caption": "Family coordination — Consent-based location sharing; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "android-control-center",
@@ -429,7 +622,8 @@
     "visuals": [
       {
         "src": "/assets/case-studies/android-control-center-01.jpg",
-        "caption": "Multi-device ADB control and queue concept"
+        "caption": "Multi-device ADB control and queue concept",
+        "kind": "concept"
       }
     ]
   },
@@ -455,19 +649,23 @@
     "visuals": [
       {
         "src": "/assets/case-studies/kotlin-email-client-01.png",
-        "caption": "Technical review and integration boundaries"
+        "caption": "Technical review and integration boundaries",
+        "kind": "concept"
       },
       {
         "src": "/assets/case-studies/kotlin-email-client-02.png",
-        "caption": "Account connection and message review"
+        "caption": "Account connection and message review",
+        "kind": "concept"
       },
       {
         "src": "/assets/case-studies/kotlin-email-client-03.png",
-        "caption": "Secure local sync architecture"
+        "caption": "Secure local sync architecture",
+        "kind": "concept"
       },
       {
         "src": "/assets/case-studies/kotlin-email-client-04.png",
-        "caption": "Acceptance checklist; test counts shown are illustrative and not verified"
+        "caption": "Acceptance checklist; test counts shown are illustrative and not verified",
+        "kind": "concept"
       }
     ]
   },
@@ -484,7 +682,19 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "Android automation for controlled message-forwarding workflows.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/android-sms-forwarding-archive-01.png",
+        "caption": "Owner-authorized notification service concept with sample configurations",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/android-sms-forwarding-archive-02.png",
+        "caption": "Illustrative service dashboard; fictional messages and metrics",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "uv-print-ar-studio",
@@ -499,7 +709,14 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "Augmented reality artwork placement, preview and quoting experience for custom print workflows.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/uv-print-ar-studio-ui-concept.svg",
+        "caption": "UV print AR studio — Artwork placement and quote preview; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "arvi-ar-simulator",
@@ -514,7 +731,19 @@
     "stage": "Prototype",
     "featured": false,
     "challenge": "Augmented-reality simulator prototype exploring placement and interactive product experiences.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/arvi-ar-simulator-archive-01.png",
+        "caption": "AR placement and anchor simulation concept",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/arvi-ar-simulator-archive-02.png",
+        "caption": "AR scene testing and simulation concept",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "zephyr-lvgl-smartwatch",
@@ -529,7 +758,19 @@
     "stage": "Prototype",
     "featured": false,
     "challenge": "Embedded smartwatch interface and device software concept using lightweight UI tooling.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/zephyr-lvgl-smartwatch-archive-01.png",
+        "caption": "Smartwatch face and navigation concept; not a physical device capture",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/zephyr-lvgl-smartwatch-archive-02.png",
+        "caption": "Smartwatch multi-screen feature concept",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "ray-live-streaming-studio",
@@ -544,7 +785,14 @@
     "stage": "In progress",
     "featured": true,
     "challenge": "Design reliable stream event handling with a path from personal use to commercial desktop distribution.",
-    "approach": "Modular Windows architecture, interactive panels, service adapters and packaging/permissions plan."
+    "approach": "Modular Windows architecture, interactive panels, service adapters and packaging/permissions plan.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/ray-live-streaming-studio-ui-concept.svg",
+        "caption": "RAY LIVE studio — Live interaction control concept; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "owner-remote-mcp",
@@ -561,7 +809,14 @@
     "stage": "In progress",
     "featured": true,
     "challenge": "Provide owner-controlled access across machines without depending on third-party remote command quotas.",
-    "approach": "Agent/server separation, tunnel planning, local CLI, file-operation policies and cross-device setup."
+    "approach": "Agent/server separation, tunnel planning, local CLI, file-operation policies and cross-device setup.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/owner-remote-mcp-ui-concept.svg",
+        "caption": "Owner remote MCP — Authorized device management; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "programming-commander-mcp",
@@ -584,7 +839,8 @@
     "visuals": [
       {
         "src": "/assets/case-studies/programming-commander-mcp-01.jpg",
-        "caption": "Development tool console"
+        "caption": "Development tool console",
+        "kind": "concept"
       }
     ]
   },
@@ -609,7 +865,8 @@
     "visuals": [
       {
         "src": "/assets/case-studies/windows-endpoint-dlp-agent-01.jpg",
-        "caption": "Endpoint policy and incident-view concept"
+        "caption": "Endpoint policy and incident-view concept",
+        "kind": "concept"
       }
     ]
   },
@@ -634,11 +891,13 @@
     "visuals": [
       {
         "src": "/assets/case-studies/privacyscanner-desktop-01.png",
-        "caption": "Local scanning and findings-review workflow"
+        "caption": "Local scanning and findings-review workflow",
+        "kind": "concept"
       },
       {
         "src": "/assets/case-studies/privacyscanner-desktop-02.png",
-        "caption": "Sample findings and review queue"
+        "caption": "Sample findings and review queue",
+        "kind": "concept"
       }
     ]
   },
@@ -663,7 +922,8 @@
     "visuals": [
       {
         "src": "/assets/case-studies/windows-ram-controller-01.jpg",
-        "caption": "Authorized local simulator interface concept"
+        "caption": "Authorized local simulator interface concept",
+        "kind": "concept"
       }
     ]
   },
@@ -680,7 +940,14 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "Win32 process and application-control utility work.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/windows-process-controller-ui-concept.svg",
+        "caption": "Windows process controller — Authorized system utility workspace; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "soundping-tray-notifier",
@@ -703,7 +970,8 @@
     "visuals": [
       {
         "src": "/assets/case-studies/soundping-tray-notifier-01.jpg",
-        "caption": "Message notification settings"
+        "caption": "Message notification settings",
+        "kind": "concept"
       }
     ]
   },
@@ -728,7 +996,8 @@
     "visuals": [
       {
         "src": "/assets/case-studies/stackdeck-developer-utility-01.jpg",
-        "caption": "Hyper-V and container workspace"
+        "caption": "Hyper-V and container workspace",
+        "kind": "concept"
       }
     ]
   },
@@ -745,7 +1014,19 @@
     "stage": "Implementation",
     "featured": false,
     "challenge": "Audio playback application with stream-oriented controls and interface work.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/streaming-audio-player-archive-01.png",
+        "caption": "Audio playback, queue and seek experience",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/streaming-audio-player-archive-02.png",
+        "caption": "Buffering and playback diagnostics",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "convalt-energy-3d-campus",
@@ -762,7 +1043,14 @@
     "featured": true,
     "challenge": "Make complex facilities spatially understandable without losing browser usability.",
     "approach": "3D structures and environments, streamed campus scenes, camera movement, performance work and WebXR compatibility planning.",
-    "link": "https://3d-landing-page-interior-exterior.vercel.app/"
+    "link": "https://3d-landing-page-interior-exterior.vercel.app/",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/convalt-energy-3d-campus-ui-concept.svg",
+        "caption": "ADN energy campus — Explorable industrial campus; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "loqelo-prelaunch-experience",
@@ -780,7 +1068,14 @@
     "featured": true,
     "challenge": "Combine motion-rich brand storytelling with a functional consent-aware signup workflow.",
     "approach": "Modular scenes, responsive frontend, server-side signup, accessibility behavior and browser QA.",
-    "link": "https://loqelo-sigma.vercel.app/"
+    "link": "https://loqelo-sigma.vercel.app/",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/loqelo-prelaunch-experience-archive-01.jpg",
+        "caption": "Mobile prelaunch concept; no confirmed launch or affiliation",
+        "kind": "demo"
+      }
+    ]
   },
   {
     "id": "eigenkern-website-redesign",
@@ -795,7 +1090,14 @@
     "stage": "Exploration",
     "featured": false,
     "challenge": "Distinctive Odoo web redesign direction centered on sober enterprise AI messaging and Waechter shadow-copy flow.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/eigenkern-website-redesign-ui-concept.svg",
+        "caption": "Enterprise AI website — Clarity for enterprise workflows; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "aurelix-digital-experience",
@@ -810,7 +1112,14 @@
     "stage": "Prototype",
     "featured": false,
     "challenge": "Brand-led responsive website and interactive presentation work.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/aurelix-digital-experience-ui-concept.svg",
+        "caption": "Luxury digital experience — Editorial brand presentation; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "bimflow-studio",
@@ -825,7 +1134,19 @@
     "stage": "Prototype",
     "featured": false,
     "challenge": "Building-information-modeling visual studio and digital workflow concept.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/bimflow-studio-archive-01.png",
+        "caption": "Desktop BIMFlow v0.3 screenshot with synthetic demonstration geometry",
+        "kind": "demo"
+      },
+      {
+        "src": "/assets/case-studies/bimflow-studio-archive-02.png",
+        "caption": "Mobile BIMFlow v0.3 screenshot with synthetic demonstration geometry",
+        "kind": "demo"
+      }
+    ]
   },
   {
     "id": "triple-double-real-estate",
@@ -840,7 +1161,29 @@
     "stage": "Prototype",
     "featured": false,
     "challenge": "Real estate presentation and product website experience.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/triple-double-real-estate-archive-01.png",
+        "caption": "Residential landing concept",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/triple-double-real-estate-archive-02.png",
+        "caption": "Property detail design",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/triple-double-real-estate-archive-03.png",
+        "caption": "Illustrative amenities and lifestyle",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/triple-double-real-estate-archive-04.png",
+        "caption": "Promotional design adaptations",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "solar-shop-web-experience",
@@ -855,7 +1198,14 @@
     "stage": "Prototype",
     "featured": false,
     "challenge": "Solar product storefront design and commerce interface workflows.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/solar-shop-web-experience-ui-concept.svg",
+        "caption": "Solar storefront — Find a suitable energy solution; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "evenir-cz-redesign",
@@ -870,7 +1220,14 @@
     "stage": "Exploration",
     "featured": false,
     "challenge": "Czech-language website redesign direction with an Odoo-oriented delivery approach.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/evenir-cz-redesign-ui-concept.svg",
+        "caption": "Czech website redesign — Přehledné digitální služby; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "q-a-whatsapp-pwa",
@@ -885,7 +1242,14 @@
     "stage": "Prototype",
     "featured": false,
     "challenge": "Progressive web app concept combining Q&A workflows with WhatsApp-based handoff.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/q-a-whatsapp-pwa-ui-concept.svg",
+        "caption": "Q&A web app — Ask a question and request a handoff; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "zolv-website",
@@ -900,7 +1264,14 @@
     "stage": "Prototype",
     "featured": false,
     "challenge": "Modern web presence and branded interaction concept.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/zolv-website-ui-concept.svg",
+        "caption": "Modern product website — Bold product-family presentation; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "walmart-azure-data-scraper",
@@ -916,7 +1287,14 @@
     "stage": "Implementation",
     "featured": true,
     "challenge": "Collect structured store data while keeping repeatable tests and hosted execution in scope.",
-    "approach": "Scraper and Azure environment setup, validation scripts and expanded automated test coverage."
+    "approach": "Scraper and Azure environment setup, validation scripts and expanded automated test coverage.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/walmart-azure-data-scraper-archive-01.jpg",
+        "caption": "Illustrative retail data console; fictional metrics and sample product records, not a verified retailer deployment",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "mariano-s-retail-scraper",
@@ -931,7 +1309,14 @@
     "stage": "Prototype",
     "featured": false,
     "challenge": "Retail data collection and workflow automation for store-oriented information processing.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/mariano-s-retail-scraper-ui-concept.svg",
+        "caption": "Grocery data collection — Retail dataset review workspace; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "owner-cpanel-ssh-integration",
@@ -947,7 +1332,14 @@
     "stage": "In progress",
     "featured": false,
     "challenge": "Remote deployment and server operations workflow connecting local agents with cPanel infrastructure.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/owner-cpanel-ssh-integration-ui-concept.svg",
+        "caption": "Hosting operations workflow — Controlled deployment and review; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "retail-intelligence-pipeline",
@@ -962,7 +1354,14 @@
     "stage": "Architecture",
     "featured": false,
     "challenge": "Structured collection, normalization and validation of retail data for downstream analytics.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/retail-intelligence-pipeline-ui-concept.svg",
+        "caption": "Retail intelligence pipeline — Data quality and normalization; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "reservechain-industrial-rwa",
@@ -980,7 +1379,14 @@
     "featured": true,
     "challenge": "Represent copper powder and nickel wire assets with testable smart contracts and evidence flows.",
     "approach": "ERC-20 contract/tests, Sepolia deployment artifacts, publication audit design and frontend/WordPress handoff checks.",
-    "link": "https://reservechain.io/"
+    "link": "https://reservechain.io/",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/reservechain-industrial-rwa-ui-concept.svg",
+        "caption": "Industrial asset platform — Tokenization prototype review; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "smartcredit-finance-platform",
@@ -995,7 +1401,19 @@
     "stage": "Prototype",
     "featured": false,
     "challenge": "Credit-oriented financial product concepts spanning core workflows and platform architecture.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/smartcredit-finance-platform-archive-01.png",
+        "caption": "API contract-change and schema comparison concept",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/smartcredit-finance-platform-archive-02.png",
+        "caption": "Financial API monitoring concept with fictional data",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "document-intelligence-django-backbone",
@@ -1010,7 +1428,19 @@
     "stage": "Architecture",
     "featured": false,
     "challenge": "Django service architecture for document intelligence pipelines and future integrations.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/document-intelligence-django-backbone-archive-01.png",
+        "caption": "Proposed service architecture illustration, not a deployed topology",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/document-intelligence-django-backbone-archive-02.png",
+        "caption": "Architecture governance workspace concept; no live service metrics",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "medidocta-platform-review",
@@ -1025,7 +1455,19 @@
     "stage": "Technical review",
     "featured": false,
     "challenge": "Technical design and quality assessment of a healthcare platform.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/medidocta-platform-review-archive-01.png",
+        "caption": "Healthcare booking architecture overview",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/medidocta-platform-review-archive-02.png",
+        "caption": "Module and access-control review concept",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "offlinepos-codebase-audit",
@@ -1040,7 +1482,19 @@
     "stage": "Technical review",
     "featured": false,
     "challenge": "Offline-first point-of-sale source review, findings and suggested remediation path.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/offlinepos-codebase-audit-archive-01.png",
+        "caption": "Offline POS workflow audit concept",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/offlinepos-codebase-audit-archive-02.png",
+        "caption": "Illustrative review findings and follow-up",
+        "kind": "concept"
+      }
+    ]
   },
   {
     "id": "enterprise-hr-technology-strategy",
@@ -1064,11 +1518,13 @@
     "visuals": [
       {
         "src": "/assets/case-studies/enterprise-hr-technology-strategy-01.png",
-        "caption": "HR platform architecture and proposed module workflow"
+        "caption": "HR platform architecture and proposed module workflow",
+        "kind": "concept"
       },
       {
         "src": "/assets/case-studies/enterprise-hr-technology-strategy-02.png",
-        "caption": "Proposed technology layers and rollout phases"
+        "caption": "Proposed technology layers and rollout phases",
+        "kind": "concept"
       }
     ]
   },
@@ -1085,6 +1541,18 @@
     "stage": "Architecture",
     "featured": false,
     "challenge": "Research into OCR pipeline options and trade-offs for document-heavy applications.",
-    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification."
+    "approach": "Project scope and implementation approach documented in the working portfolio history; production outcomes require separate verification.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/ocr-technical-selection-study-archive-01.png",
+        "caption": "OCR evaluation dashboard concept; scores are fictional examples",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/ocr-technical-selection-study-archive-02.png",
+        "caption": "Illustrative extraction pipeline and review screen",
+        "kind": "concept"
+      }
+    ]
   }
 ]
