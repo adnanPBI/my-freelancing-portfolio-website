@@ -247,7 +247,7 @@
     "challenge": "Turn camera imagery into stable, bounded screen and 3D gaze coordinates while controlling jitter, drift, stale frames, device faults and calibration integrity.",
     "approach": "Built a Windows desktop and CLI around OpenCV pupil processing, MediaPipe iris/head landmarks, subject-specific 16-target screen and measured 3D calibration, world-space ray/surface intersection, filtering, recording/replay, reports, and local SDK/API integration. Validated source and frozen software through Windows CI and camera-SDK emulation; real-rig accuracy remains to be measured.",
     "link": "https://github.com/adnanPBI/gazespace-studio",
-    "repositoryAccess": "private",
+    "repositoryAccess": "public",
     "caseStudy": {
       "version": "0.2.1",
       "status": "Windows software verified · physical camera, human gaze accuracy and original-client integration pending",
@@ -296,9 +296,14 @@
         "Final integration into a client's existing Windows codebase, client acceptance and publisher signing not yet performed."
       ],
       "ciUrl": "https://github.com/adnanPBI/gazespace-studio/actions/runs/44299541968",
-      "visibilityNote": "Source code and CI evidence are in a private GitHub repository; access is available by request. The illustration is conceptual, not an application screenshot."
+      "visibilityNote": "Source code and Windows CI evidence are publicly accessible. The first frame is an actual offscreen Windows CI render; the second is a UI concept. Neither establishes physical camera or human gaze accuracy."
     },
     "visuals": [
+      {
+        "src": "/assets/case-studies/eye-gaze-calibration-system-windows-ci.png",
+        "caption": "GazeSpace Studio v0.2.1 — actual Windows CI render of the Live workspace; no camera connected.",
+        "kind": "demo"
+      },
       {
         "src": "/assets/case-studies/eye-gaze-calibration-system-ui-concept.svg",
         "caption": "GazeSpace Studio — Calibrated gaze workspace; new illustrative UI concept, not a verified screenshot",

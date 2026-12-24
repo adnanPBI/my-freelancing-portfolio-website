@@ -50,7 +50,9 @@ test('GazeSpace Studio has a unique, evidence-backed case file in both themes',(
   assert.equal(p.category,'Value Added Projects');
   assert.equal(p.featured,true);
   assert.equal(p.stage,'In progress');
-  assert.equal(p.repositoryAccess,'private');
+  assert.equal(p.repositoryAccess,'public');
+  assert.equal(p.visuals[0].kind,'demo');
+  assert.match(p.visuals[0].caption,/actual Windows CI render/);
   assert.equal(p.link,'https://github.com/'+['ad','nanPBI'].join('')+'/gazespace-studio');
   assert.ok(p.caseStudy.deliverables.length>=7);
   assert.ok(p.caseStudy.evidence.length>=6);

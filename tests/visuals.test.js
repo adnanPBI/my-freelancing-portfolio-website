@@ -9,7 +9,7 @@ test('all project dossiers reference distinct, valid UI assets with honest sourc
     assert.ok(v.src.startsWith(prefix));assert.match(v.src.slice(prefix.length),/^[a-z0-9-]+[.](png|jpg|svg)$/);
     assert.ok(v.caption?.trim());assert.ok(['concept','demo','diagram'].includes(v.kind));
     assert.ok(!seen.has(v.src));seen.add(v.src);assert.ok(existsSync(new URL('..'+v.src,import.meta.url)),v.src);
-  }} assert.equal(seen.size,86);
+  }} assert.equal(seen.size,87);
 });
 test('both themes render the project gallery, cover and frame count',()=>{
   for(const path of ['../app.js','../themes/studio/app.js']){
