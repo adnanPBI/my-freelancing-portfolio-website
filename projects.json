@@ -429,7 +429,7 @@
     "visuals": [
       {
         "src": "/assets/case-studies/android-control-center-01.jpg",
-        "caption": "Local scanning workflow"
+        "caption": "Multi-device ADB control and queue concept"
       }
     ]
   },
@@ -455,18 +455,19 @@
     "visuals": [
       {
         "src": "/assets/case-studies/kotlin-email-client-01.png",
-        "caption": "Authorized account onboarding"
+        "caption": "Technical review and integration boundaries"
       },
       {
         "src": "/assets/case-studies/kotlin-email-client-02.png",
-        "caption": "Proposed synchronization architecture"
+        "caption": "Account connection and message review"
       },
       {
         "src": "/assets/case-studies/kotlin-email-client-03.png",
-        "caption": "Review and acceptance checklist"
+        "caption": "Secure local sync architecture"
       },
       {
-        "src": "/assets/case-studies/kotlin-email-client-04.png"
+        "src": "/assets/case-studies/kotlin-email-client-04.png",
+        "caption": "Acceptance checklist; test counts shown are illustrative and not verified"
       }
     ]
   },
@@ -633,11 +634,11 @@
     "visuals": [
       {
         "src": "/assets/case-studies/privacyscanner-desktop-01.png",
-        "caption": "Privacy inspection and review"
+        "caption": "Local scanning and findings-review workflow"
       },
       {
         "src": "/assets/case-studies/privacyscanner-desktop-02.png",
-        "caption": "HR modules and workflow"
+        "caption": "Sample findings and review queue"
       }
     ]
   },
@@ -1063,11 +1064,11 @@
     "visuals": [
       {
         "src": "/assets/case-studies/enterprise-hr-technology-strategy-01.png",
-        "caption": "Proposed technology layers"
+        "caption": "HR platform architecture and proposed module workflow"
       },
       {
         "src": "/assets/case-studies/enterprise-hr-technology-strategy-02.png",
-        "caption": "Module review scope"
+        "caption": "Proposed technology layers and rollout phases"
       }
     ]
   },
