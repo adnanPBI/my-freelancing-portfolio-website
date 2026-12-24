@@ -77,3 +77,15 @@ test('GazeSpace belongs to the Value Added category, not README prose',()=>{
   assert.doesNotMatch(load('README.md'),/GazeSpace Studio case file|GazeSpace Studio 0\.2\.1/);
   assert.ok(project.caseStudy.deliverables.length>=7);
 });
+
+
+test('both contact sections use only the approved marketplace profile links without an inquiry form',()=>{
+  const urls=['https://www.fiverr.com/'+['ad','nanrnd'].join(''),'https://www.freelancer.com/u/'+['Ad','nan777'].join(''),'https://www.upwork.com/freelancers/~0119dbd3f1bb9886a9'];
+  for(const page of ['index.html','themes/studio/index.html']){
+    const html=load(page);
+    for(const url of urls)assert.ok(html.includes('href="'+url+'" target="_blank" rel="noopener noreferrer"'),page+' '+url);
+    assert.match(html,/Upwork sign-in required/);
+    assert.doesNotMatch(html,/id="contact-form"/);
+  }
+  for(const script of ['app.js','themes/studio/app.js'])assert.doesNotMatch(load(script),/wireContact\(|\/api\/inquiries/);
+});

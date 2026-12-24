@@ -1,13 +1,13 @@
 # Engineering Portfolio — Multiple Themes
 
-A full-stack, responsive portfolio showcasing **59 project dossiers across nine engineering disciplines**. Two original visual presentations can be switched without changing content or duplicating inquiry data.
+A full-stack, responsive portfolio showcasing **59 project dossiers across nine engineering disciplines**. Two original visual presentations can be switched without changing content.
 
 ## Available themes
 
 - **Industrial** (default): technical editorial design, metallic accents, large typographic sections and engineering illustrations. URL: `/`.
 - **Studio**: the original interface-led portfolio with luminous accents, interactive dashboard artwork and project panels. URL: `/themes/studio/index.html`.
 
-Both provide the same project index, filtering, search, category browsing, project dossiers and contact form. Use the **Theme** selector at the lower-left. Preference is retained on the visitor's device. Future themes are registered in `themes/manifest.json`; see `themes/README.md`.
+Both provide the same project index, filtering, search, category browsing, project dossiers and marketplace profile links. Use the **Theme** selector at the lower-left. Preference is retained on the visitor's device. Future themes are registered in `themes/manifest.json`; see `themes/README.md`.
 
 ## Source map
 
@@ -34,7 +34,7 @@ npm test
 npm start
 ```
 
-Visit `http://127.0.0.1:3000` for Industrial, then choose **Studio** from the Theme selector. Direct theme links are available for review. The form submits to `/api/inquiries` and stores entries in the server-side SQLite database; it does not automatically send email.
+Visit `http://127.0.0.1:3000` for Industrial, then choose **Studio** from the Theme selector. Direct theme links are available for review. Contact buttons open the verified marketplace profiles; public visitors are not asked to submit personal details to this site. The existing private inquiry API remains available for separately configured legacy deployments.
 
 To access `/admin.html`, configure `ADMIN_TOKEN` as a server-side secret (16+ random characters), and configure `DATA_DIR` on durable storage. See `.env.example` and `DEPLOYMENT.md`. Avoid running the inquiry backend on an ephemeral filesystem if messages must persist.
 

@@ -44,6 +44,11 @@ test('no personal name or visual-reference marketing remains in tracked source',
       const allowed='https://github.com/'+['ad','nanPBI'].join('')+'/gazespace-studio';
       text=text.replaceAll(allowed,'https://github.com/repository-owner/gazespace-studio');
     }
+    // User-approved exact marketplace URLs are allowed without changing neutral branding.
+    if (rel==='index.html'||rel==='themes/studio/index.html') {
+      text=text.replaceAll('https://www.fiverr.com/'+['ad','nanrnd'].join(''),'https://www.fiverr.com/profile');
+      text=text.replaceAll('https://www.freelancer.com/u/'+['Ad','nan777'].join(''),'https://www.freelancer.com/u/profile');
+    }
     assert.doesNotMatch(text,new RegExp(['ad','nan'].join(''),'i'), rel);
     assert.doesNotMatch(text,/reservechain[-\s]*(?:inspired|style|themed)|inspired\s+by\s+reservechain/i,rel);
   }
