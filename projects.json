@@ -22,6 +22,16 @@
         "src": "/assets/case-studies/barkindex-cctv-ui-concept.svg",
         "caption": "BarkIndex — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/barkindex-cctv-extended-gui-1.svg",
+        "caption": "Timestamp reconciliation and clip review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/barkindex-cctv-extended-gui-2.svg",
+        "caption": "Clip export index — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -48,6 +58,16 @@
       {
         "src": "/assets/case-studies/rust-licensekit-ui-concept.svg",
         "caption": "LicenseKit — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/rust-licensekit-extended-gui-1.svg",
+        "caption": "License policy and SDK configuration — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/rust-licensekit-extended-gui-2.svg",
+        "caption": "Offline validation and SDK test bench — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ],
@@ -77,6 +97,16 @@
         "src": "/assets/case-studies/occludetrack-video-ui-concept.svg",
         "caption": "OccludeTrack — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/occludetrack-video-extended-gui-1.svg",
+        "caption": "Video object track workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/occludetrack-video-extended-gui-2.svg",
+        "caption": "Occlusion and mask review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -102,6 +132,16 @@
       {
         "src": "/assets/case-studies/remotelink-android-ui-concept.svg",
         "caption": "RemoteLink — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/remotelink-android-extended-gui-1.svg",
+        "caption": "Consented Android session pairing — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/remotelink-android-extended-gui-2.svg",
+        "caption": "Remote assistance session review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -130,6 +170,16 @@
         "src": "/assets/case-studies/formafind-mcp-ui-concept.svg",
         "caption": "FormaFind — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/formafind-mcp-extended-gui-1.svg",
+        "caption": "Furniture catalog search & selection — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/formafind-mcp-extended-gui-2.svg",
+        "caption": "Approval-gated catalog import — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -154,6 +204,16 @@
       {
         "src": "/assets/case-studies/salon-react-native-ui-concept.svg",
         "caption": "Studio Reserve — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/salon-react-native-extended-gui-1.svg",
+        "caption": "Salon appointment selection — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/salon-react-native-extended-gui-2.svg",
+        "caption": "Appointment summary and confirmation — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -2299,6 +2359,16 @@
         "src": "/assets/case-studies/weaving-erp-google-sheets-sync-archive-01.jpg",
         "caption": "Original technical overview diagram",
         "kind": "diagram"
+      },
+      {
+        "src": "/assets/case-studies/weaving-erp-google-sheets-sync-extended-gui-1.svg",
+        "caption": "Source reconciliation review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/weaving-erp-google-sheets-sync-extended-gui-2.svg",
+        "caption": "Owner decision and cycle audit — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2325,6 +2395,16 @@
       {
         "src": "/assets/case-studies/freight-cost-manager-archive-02.png",
         "caption": "Freight analysis dashboard with fictional metrics",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/freight-cost-manager-extended-gui-1.svg",
+        "caption": "Freight quotation builder — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/freight-cost-manager-extended-gui-2.svg",
+        "caption": "Corporate freight cost breakdown — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -2353,6 +2433,16 @@
         "src": "/assets/case-studies/pharmaceutical-patient-records-archive-02.png",
         "caption": "Fictional clinical workflow; no real patient or medical data",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/pharmaceutical-patient-records-extended-gui-1.svg",
+        "caption": "Privacy-safe patient record editor — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/pharmaceutical-patient-records-extended-gui-2.svg",
+        "caption": "Record access and audit desk — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2374,6 +2464,16 @@
       {
         "src": "/assets/case-studies/django-application-backbone-ui-concept.svg",
         "caption": "Django application backbone — Modular service foundation; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/django-application-backbone-extended-gui-1.svg",
+        "caption": "Service module and API contract — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/django-application-backbone-extended-gui-2.svg",
+        "caption": "Integration test design — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -2402,6 +2502,16 @@
         "src": "/assets/case-studies/laravel-otp-refactor-archive-02.png",
         "caption": "Auth and rollout monitoring concept; no live metrics",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/laravel-otp-refactor-extended-gui-1.svg",
+        "caption": "Authentication flow preview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/laravel-otp-refactor-extended-gui-2.svg",
+        "caption": "OTP state and error handling — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2428,6 +2538,16 @@
         "src": "/assets/case-studies/sharepoint-delete-protection-01.jpg",
         "caption": "Deletion approval and governance concept",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/sharepoint-delete-protection-extended-gui-1.svg",
+        "caption": "Document deletion request dashboard — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/sharepoint-delete-protection-extended-gui-2.svg",
+        "caption": "Approval and audit history — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2450,6 +2570,16 @@
       {
         "src": "/assets/case-studies/cleaning-operations-platform-ui-concept.svg",
         "caption": "Cleaning operations — Scheduling and workforce workspace; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/cleaning-operations-platform-extended-gui-1.svg",
+        "caption": "Cleaning assignment calendar — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/cleaning-operations-platform-extended-gui-2.svg",
+        "caption": "Worker task completion and supplies — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -2474,6 +2604,16 @@
         "src": "/assets/case-studies/yolo-detection-v2-ui-concept.svg",
         "caption": "Object detection V2 — Object recognition demo concept; new illustrative UI concept, not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/yolo-detection-v2-extended-gui-1.svg",
+        "caption": "Synthetic object detection workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/yolo-detection-v2-extended-gui-2.svg",
+        "caption": "Evaluation benchmark inspector — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2496,6 +2636,16 @@
       {
         "src": "/assets/case-studies/gcc-license-plate-recognition-archive-01.jpg",
         "caption": "Illustrative plate-recognition console; fictional registration values and unverified metrics",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/gcc-license-plate-recognition-extended-gui-1.svg",
+        "caption": "Plate recognition review workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/gcc-license-plate-recognition-extended-gui-2.svg",
+        "caption": "Recognition validation desk — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -2583,6 +2733,16 @@
         "src": "/assets/case-studies/eye-gaze-calibration-system-ui-concept.svg",
         "caption": "GazeSpace Studio — Calibrated gaze workspace; new illustrative UI concept, not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/eye-gaze-calibration-system-extended-gui-1.svg",
+        "caption": "Gaze calibration grid — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/eye-gaze-calibration-system-extended-gui-2.svg",
+        "caption": "Spatial gaze mapping review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2606,6 +2766,16 @@
         "src": "/assets/case-studies/invoice-ocr-with-gemma-3-ui-concept.svg",
         "caption": "Invoice OCR — Extraction and verification; new illustrative UI concept, not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/invoice-ocr-with-gemma-3-extended-gui-1.svg",
+        "caption": "Invoice capture and extraction — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/invoice-ocr-with-gemma-3-extended-gui-2.svg",
+        "caption": "Structured invoice fields — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2627,6 +2797,16 @@
       {
         "src": "/assets/case-studies/arabic-legal-ocr-ui-concept.svg",
         "caption": "Arabic legal OCR — Bilingual document review; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/arabic-legal-ocr-extended-gui-1.svg",
+        "caption": "Arabic document recognition workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/arabic-legal-ocr-extended-gui-2.svg",
+        "caption": "Structured legal field review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -2655,6 +2835,16 @@
         "src": "/assets/case-studies/face-redaction-pipeline-archive-02.png",
         "caption": "Review and masking timeline; displayed accuracy is illustrative",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/face-redaction-pipeline-extended-gui-1.svg",
+        "caption": "Privacy redaction workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/face-redaction-pipeline-extended-gui-2.svg",
+        "caption": "Redaction verification panel — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2681,6 +2871,16 @@
       {
         "src": "/assets/case-studies/offline-object-detector-archive-02.png",
         "caption": "Proposed release dashboard; signing and benchmark claims are illustrative",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/offline-object-detector-extended-gui-1.svg",
+        "caption": "Local detection configuration — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/offline-object-detector-extended-gui-2.svg",
+        "caption": "Local inference review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -2710,6 +2910,16 @@
         "src": "/assets/case-studies/python-rag-backbone-archive-02.png",
         "caption": "Document retrieval quality and source inspection",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/python-rag-backbone-extended-gui-1.svg",
+        "caption": "Document ingestion control room — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/python-rag-backbone-extended-gui-2.svg",
+        "caption": "Retrieval and citation inspector — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2732,6 +2942,16 @@
         "src": "/assets/case-studies/offline-cuda-text-to-speech-ui-concept.svg",
         "caption": "Offline speech studio — Local speech generation workspace; new illustrative UI concept, not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/offline-cuda-text-to-speech-extended-gui-1.svg",
+        "caption": "Local speech synthesis desk — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/offline-cuda-text-to-speech-extended-gui-2.svg",
+        "caption": "Audio preview and export — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2753,6 +2973,16 @@
       {
         "src": "/assets/case-studies/audio-stream-monitoring-ui-concept.svg",
         "caption": "Stream monitor — Audio stream event review; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/audio-stream-monitoring-extended-gui-1.svg",
+        "caption": "Audio stream observation — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/audio-stream-monitoring-extended-gui-2.svg",
+        "caption": "Event timeline and annotations — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -2777,6 +3007,16 @@
         "src": "/assets/case-studies/aster-booking-ordering-ui-concept.svg",
         "caption": "Aster booking & ordering — Discover, reserve, confirm; new illustrative UI concept, not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/aster-booking-ordering-extended-gui-1.svg",
+        "caption": "Service and product discovery — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/aster-booking-ordering-extended-gui-2.svg",
+        "caption": "Booking and order confirmation — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2800,6 +3040,16 @@
       {
         "src": "/assets/case-studies/rise-bionics-3d-scan-uploader-ui-concept.svg",
         "caption": "3D scan uploader — Capture and resumable delivery; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/rise-bionics-3d-scan-uploader-extended-gui-1.svg",
+        "caption": "Clinical scan capture preview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/rise-bionics-3d-scan-uploader-extended-gui-2.svg",
+        "caption": "Resumable upload tracking — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -2828,6 +3078,16 @@
         "src": "/assets/case-studies/meridian-risk-mobile-app-archive-02.png",
         "caption": "Illustrative incident-response dashboard; sample risk data",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/meridian-risk-mobile-app-extended-gui-1.svg",
+        "caption": "Mobile risk workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/meridian-risk-mobile-app-extended-gui-2.svg",
+        "caption": "Risk mitigation detail — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2855,6 +3115,16 @@
         "src": "/assets/case-studies/giving-local-marketplace-archive-02.png",
         "caption": "Fictional listings and exchange workflow",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/giving-local-marketplace-extended-gui-1.svg",
+        "caption": "Community donation discovery — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/giving-local-marketplace-extended-gui-2.svg",
+        "caption": "Donation claim and handoff — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2876,6 +3146,16 @@
       {
         "src": "/assets/case-studies/android-family-tracker-ui-concept.svg",
         "caption": "Family coordination — Consent-based location sharing; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/android-family-tracker-extended-gui-1.svg",
+        "caption": "Consent-based location sharing — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/android-family-tracker-extended-gui-2.svg",
+        "caption": "Family privacy and revocation — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -2903,6 +3183,16 @@
       {
         "src": "/assets/case-studies/android-control-center-01.jpg",
         "caption": "Multi-device ADB control and queue concept",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/android-control-center-extended-gui-1.svg",
+        "caption": "Authorized device test console — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/android-control-center-extended-gui-2.svg",
+        "caption": "Device operation audit — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -2946,6 +3236,16 @@
         "src": "/assets/case-studies/kotlin-email-client-04.png",
         "caption": "Acceptance checklist; test counts shown are illustrative and not verified",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/kotlin-email-client-extended-gui-1.svg",
+        "caption": "Mailbox connection and folders — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/kotlin-email-client-extended-gui-2.svg",
+        "caption": "Email synchronization review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2973,6 +3273,16 @@
         "src": "/assets/case-studies/android-sms-forwarding-archive-02.png",
         "caption": "Illustrative service dashboard; fictional messages and metrics",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/android-sms-forwarding-extended-gui-1.svg",
+        "caption": "Owner-authorized SMS workflow — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/android-sms-forwarding-extended-gui-2.svg",
+        "caption": "Forwarding review and revocation — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2994,6 +3304,16 @@
       {
         "src": "/assets/case-studies/uv-print-ar-studio-ui-concept.svg",
         "caption": "UV print AR studio — Artwork placement and quote preview; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/uv-print-ar-studio-extended-gui-1.svg",
+        "caption": "AR artwork placement — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/uv-print-ar-studio-extended-gui-2.svg",
+        "caption": "Print preview and quote — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3022,6 +3342,16 @@
         "src": "/assets/case-studies/arvi-ar-simulator-archive-02.png",
         "caption": "AR scene testing and simulation concept",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/arvi-ar-simulator-extended-gui-1.svg",
+        "caption": "AR object preview workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/arvi-ar-simulator-extended-gui-2.svg",
+        "caption": "Interactive scene inspector — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3049,6 +3379,16 @@
         "src": "/assets/case-studies/zephyr-lvgl-smartwatch-archive-02.png",
         "caption": "Smartwatch multi-screen feature concept",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/zephyr-lvgl-smartwatch-extended-gui-1.svg",
+        "caption": "Embedded watch interface preview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/zephyr-lvgl-smartwatch-extended-gui-2.svg",
+        "caption": "Embedded UI navigation — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3070,6 +3410,16 @@
       {
         "src": "/assets/case-studies/ray-live-streaming-studio-ui-concept.svg",
         "caption": "RAY LIVE studio — Live interaction control concept; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/ray-live-streaming-studio-extended-gui-1.svg",
+        "caption": "Live stream workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/ray-live-streaming-studio-extended-gui-2.svg",
+        "caption": "Live event activity panel — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3094,6 +3444,16 @@
       {
         "src": "/assets/case-studies/owner-remote-mcp-ui-concept.svg",
         "caption": "Owner remote MCP — Authorized device management; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/owner-remote-mcp-extended-gui-1.svg",
+        "caption": "Owner-managed device enrollment — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/owner-remote-mcp-extended-gui-2.svg",
+        "caption": "Authorized operation audit — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3121,6 +3481,16 @@
         "src": "/assets/case-studies/programming-commander-mcp-01.jpg",
         "caption": "Development tool console",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/programming-commander-mcp-extended-gui-1.svg",
+        "caption": "Authorized developer tool console — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/programming-commander-mcp-extended-gui-2.svg",
+        "caption": "Build and validation checklist — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3146,6 +3516,16 @@
       {
         "src": "/assets/case-studies/windows-endpoint-dlp-agent-01.jpg",
         "caption": "Endpoint policy and incident-view concept",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/windows-endpoint-dlp-agent-extended-gui-1.svg",
+        "caption": "Local data protection policy — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/windows-endpoint-dlp-agent-extended-gui-2.svg",
+        "caption": "Privacy-preserving event review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3178,6 +3558,16 @@
         "src": "/assets/case-studies/privacyscanner-desktop-02.png",
         "caption": "Sample findings and review queue",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/privacyscanner-desktop-extended-gui-1.svg",
+        "caption": "Local sensitive-content scan — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/privacyscanner-desktop-extended-gui-2.svg",
+        "caption": "Privacy findings inspector — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3204,6 +3594,16 @@
         "src": "/assets/case-studies/windows-ram-controller-01.jpg",
         "caption": "Authorized local simulator interface concept",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/windows-ram-controller-extended-gui-1.svg",
+        "caption": "Local simulator resource workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/windows-ram-controller-extended-gui-2.svg",
+        "caption": "Resource scenario comparison — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3225,6 +3625,16 @@
       {
         "src": "/assets/case-studies/windows-process-controller-ui-concept.svg",
         "caption": "Windows process controller — Authorized system utility workspace; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/windows-process-controller-extended-gui-1.svg",
+        "caption": "Local process status viewer — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/windows-process-controller-extended-gui-2.svg",
+        "caption": "Process action audit — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3252,6 +3662,16 @@
         "src": "/assets/case-studies/soundping-tray-notifier-01.jpg",
         "caption": "Message notification settings",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/soundping-tray-notifier-extended-gui-1.svg",
+        "caption": "Tray sound configuration — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/soundping-tray-notifier-extended-gui-2.svg",
+        "caption": "Notification preview and history — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3277,6 +3697,16 @@
       {
         "src": "/assets/case-studies/stackdeck-developer-utility-01.jpg",
         "caption": "Hyper-V and container workspace",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/stackdeck-developer-utility-extended-gui-1.svg",
+        "caption": "Local VM & container overview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/stackdeck-developer-utility-extended-gui-2.svg",
+        "caption": "Release and health inspector — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3305,6 +3735,16 @@
         "src": "/assets/case-studies/streaming-audio-player-archive-02.png",
         "caption": "Buffering and playback diagnostics",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/streaming-audio-player-extended-gui-1.svg",
+        "caption": "Audio stream player — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/streaming-audio-player-extended-gui-2.svg",
+        "caption": "Stream buffering and diagnostics — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3328,6 +3768,16 @@
       {
         "src": "/assets/case-studies/convalt-energy-3d-campus-ui-concept.svg",
         "caption": "ADN energy campus — Explorable industrial campus; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/convalt-energy-3d-campus-extended-gui-1.svg",
+        "caption": "Industrial campus navigation — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/convalt-energy-3d-campus-extended-gui-2.svg",
+        "caption": "Industrial infrastructure scene review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3354,6 +3804,16 @@
         "src": "/assets/case-studies/loqelo-prelaunch-experience-archive-01.jpg",
         "caption": "Mobile prelaunch concept; no confirmed launch or affiliation",
         "kind": "demo"
+      },
+      {
+        "src": "/assets/case-studies/loqelo-prelaunch-experience-extended-gui-1.svg",
+        "caption": "Responsive prelaunch landing — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/loqelo-prelaunch-experience-extended-gui-2.svg",
+        "caption": "Signup and responsive UI states — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3376,6 +3836,16 @@
         "src": "/assets/case-studies/eigenkern-website-redesign-ui-concept.svg",
         "caption": "Enterprise AI website — Clarity for enterprise workflows; new illustrative UI concept, not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/eigenkern-website-redesign-extended-gui-1.svg",
+        "caption": "Enterprise AI homepage concept — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/eigenkern-website-redesign-extended-gui-2.svg",
+        "caption": "Shadow-copy flow concept — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3397,6 +3867,16 @@
       {
         "src": "/assets/case-studies/aurelix-digital-experience-ui-concept.svg",
         "caption": "Luxury digital experience — Editorial brand presentation; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/aurelix-digital-experience-extended-gui-1.svg",
+        "caption": "Brand experience home — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/aurelix-digital-experience-extended-gui-2.svg",
+        "caption": "Responsive interaction detail — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3425,6 +3905,16 @@
         "src": "/assets/case-studies/bimflow-studio-archive-02.png",
         "caption": "Mobile BIMFlow v0.3 screenshot with synthetic demonstration geometry",
         "kind": "demo"
+      },
+      {
+        "src": "/assets/case-studies/bimflow-studio-extended-gui-1.svg",
+        "caption": "BIM model viewer workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/bimflow-studio-extended-gui-2.svg",
+        "caption": "CAD validation and element properties — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3462,6 +3952,16 @@
         "src": "/assets/case-studies/triple-double-real-estate-archive-04.png",
         "caption": "Promotional design adaptations",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/triple-double-real-estate-extended-gui-1.svg",
+        "caption": "Property listing search — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/triple-double-real-estate-extended-gui-2.svg",
+        "caption": "Property detail and enquiry — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3483,6 +3983,16 @@
       {
         "src": "/assets/case-studies/solar-shop-web-experience-ui-concept.svg",
         "caption": "Solar storefront — Find a suitable energy solution; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/solar-shop-web-experience-extended-gui-1.svg",
+        "caption": "Solar storefront catalog — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/solar-shop-web-experience-extended-gui-2.svg",
+        "caption": "Solar product comparison — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3506,6 +4016,16 @@
         "src": "/assets/case-studies/evenir-cz-redesign-ui-concept.svg",
         "caption": "Czech website redesign — Přehledné digitální služby; new illustrative UI concept, not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/evenir-cz-redesign-extended-gui-1.svg",
+        "caption": "Czech website storefront concept — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/evenir-cz-redesign-extended-gui-2.svg",
+        "caption": "Odoo-ready content planning — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3528,6 +4048,16 @@
         "src": "/assets/case-studies/q-a-whatsapp-pwa-ui-concept.svg",
         "caption": "Q&A web app — Ask a question and request a handoff; new illustrative UI concept, not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/q-a-whatsapp-pwa-extended-gui-1.svg",
+        "caption": "Question and answer PWA — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/q-a-whatsapp-pwa-extended-gui-2.svg",
+        "caption": "Human-reviewed WhatsApp handoff — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3549,6 +4079,16 @@
       {
         "src": "/assets/case-studies/zolv-website-ui-concept.svg",
         "caption": "Modern product website — Bold product-family presentation; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/zolv-website-extended-gui-1.svg",
+        "caption": "Branded website landing — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/zolv-website-extended-gui-2.svg",
+        "caption": "Responsive page and interaction states — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3573,6 +4113,16 @@
         "src": "/assets/case-studies/walmart-azure-data-scraper-archive-01.jpg",
         "caption": "Illustrative retail data console; fictional metrics and sample product records, not a verified retailer deployment",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/walmart-azure-data-scraper-extended-gui-1.svg",
+        "caption": "Authorized retail export import — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/walmart-azure-data-scraper-extended-gui-2.svg",
+        "caption": "Retail data validation and storage — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3594,6 +4144,16 @@
       {
         "src": "/assets/case-studies/mariano-s-retail-scraper-ui-concept.svg",
         "caption": "Grocery data collection — Retail dataset review workspace; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/mariano-s-retail-scraper-extended-gui-1.svg",
+        "caption": "Retail collection workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/mariano-s-retail-scraper-extended-gui-2.svg",
+        "caption": "Normalized dataset preview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3618,6 +4178,16 @@
         "src": "/assets/case-studies/owner-cpanel-ssh-integration-ui-concept.svg",
         "caption": "Hosting operations workflow — Controlled deployment and review; new illustrative UI concept, not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/owner-cpanel-ssh-integration-extended-gui-1.svg",
+        "caption": "Authorized deployment overview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/owner-cpanel-ssh-integration-extended-gui-2.svg",
+        "caption": "Release audit and rollback review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3639,6 +4209,16 @@
       {
         "src": "/assets/case-studies/retail-intelligence-pipeline-ui-concept.svg",
         "caption": "Retail intelligence pipeline — Data quality and normalization; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/retail-intelligence-pipeline-extended-gui-1.svg",
+        "caption": "Retail data intake and mapping — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/retail-intelligence-pipeline-extended-gui-2.svg",
+        "caption": "Analytics readiness dashboard — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3664,6 +4244,16 @@
       {
         "src": "/assets/case-studies/reservechain-industrial-rwa-ui-concept.svg",
         "caption": "Industrial asset platform — Tokenization prototype review; new illustrative UI concept, not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/reservechain-industrial-rwa-extended-gui-1.svg",
+        "caption": "Industrial asset registry prototype — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/reservechain-industrial-rwa-extended-gui-2.svg",
+        "caption": "Testnet and CMS integration review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3692,6 +4282,16 @@
         "src": "/assets/case-studies/smartcredit-finance-platform-archive-02.png",
         "caption": "Financial API monitoring concept with fictional data",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/smartcredit-finance-platform-extended-gui-1.svg",
+        "caption": "Synthetic finance case workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/smartcredit-finance-platform-extended-gui-2.svg",
+        "caption": "API response and data handling — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3718,6 +4318,16 @@
       {
         "src": "/assets/case-studies/document-intelligence-django-backbone-archive-02.png",
         "caption": "Architecture governance workspace concept; no live service metrics",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/document-intelligence-django-backbone-extended-gui-1.svg",
+        "caption": "Document intake service workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/document-intelligence-django-backbone-extended-gui-2.svg",
+        "caption": "Structured extraction and API review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3746,6 +4356,16 @@
         "src": "/assets/case-studies/medidocta-platform-review-archive-02.png",
         "caption": "Module and access-control review concept",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/medidocta-platform-review-extended-gui-1.svg",
+        "caption": "Healthcare workflow audit — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/medidocta-platform-review-extended-gui-2.svg",
+        "caption": "Engineering findings and acceptance plan — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3772,6 +4392,16 @@
       {
         "src": "/assets/case-studies/offlinepos-codebase-audit-archive-02.png",
         "caption": "Illustrative review findings and follow-up",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/offlinepos-codebase-audit-extended-gui-1.svg",
+        "caption": "Offline POS workflow inspector — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/offlinepos-codebase-audit-extended-gui-2.svg",
+        "caption": "Offline recovery test plan — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -3805,6 +4435,16 @@
         "src": "/assets/case-studies/enterprise-hr-technology-strategy-02.png",
         "caption": "Proposed technology layers and rollout phases",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/enterprise-hr-technology-strategy-extended-gui-1.svg",
+        "caption": "HR platform architecture workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/enterprise-hr-technology-strategy-extended-gui-2.svg",
+        "caption": "Phased delivery and integration plan — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3831,6 +4471,16 @@
       {
         "src": "/assets/case-studies/ocr-technical-selection-study-archive-02.png",
         "caption": "Illustrative extraction pipeline and review screen",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/ocr-technical-selection-study-extended-gui-1.svg",
+        "caption": "OCR candidate comparison — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/ocr-technical-selection-study-extended-gui-2.svg",
+        "caption": "Evaluation evidence matrix — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -4145,6 +4795,16 @@
         "src": "/assets/case-studies/apk-signing-assessment-ui-concept.svg",
         "caption": "APK Signing — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/apk-signing-assessment-extended-gui-1.svg",
+        "caption": "APK signing compatibility review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/apk-signing-assessment-extended-gui-2.svg",
+        "caption": "Update compatibility checklist — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -4170,6 +4830,16 @@
       {
         "src": "/assets/case-studies/fieldlink-split-level-concept-ui-concept.svg",
         "caption": "FIELDLINK — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/fieldlink-split-level-concept-extended-gui-1.svg",
+        "caption": "Site and level planning — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/fieldlink-split-level-concept-extended-gui-2.svg",
+        "caption": "Architectural drawing and section review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -4197,6 +4867,16 @@
         "src": "/assets/case-studies/live-servo-bridge-ui-concept.svg",
         "caption": "Servo Bridge — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/live-servo-bridge-extended-gui-1.svg",
+        "caption": "Event to servo simulation — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/live-servo-bridge-extended-gui-2.svg",
+        "caption": "Eight-channel simulator review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -4223,6 +4903,16 @@
         "src": "/assets/case-studies/vividstream-flutter-video-ui-concept.svg",
         "caption": "VividStream — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/vividstream-flutter-video-extended-gui-1.svg",
+        "caption": "Mobile video publishing — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/vividstream-flutter-video-extended-gui-2.svg",
+        "caption": "Adaptive playback and library — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -4248,6 +4938,16 @@
       {
         "src": "/assets/case-studies/raceday-swiftui-points-ui-concept.svg",
         "caption": "RaceDay Points — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/raceday-swiftui-points-extended-gui-1.svg",
+        "caption": "Read-only meeting and scoring — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/raceday-swiftui-points-extended-gui-2.svg",
+        "caption": "Leaderboard and scoring audit — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -4276,6 +4976,16 @@
         "src": "/assets/case-studies/image-inventory-rest-api-ui-concept.svg",
         "caption": "Image Inventory — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/image-inventory-rest-api-extended-gui-1.svg",
+        "caption": "Image inventory extraction — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/image-inventory-rest-api-extended-gui-2.svg",
+        "caption": "Structured API response preview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -4303,6 +5013,16 @@
         "src": "/assets/case-studies/arabic-restaurant-ordering-ui-concept.svg",
         "caption": "Restaurant Orders — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/arabic-restaurant-ordering-extended-gui-1.svg",
+        "caption": "Restaurant menu and order preview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/arabic-restaurant-ordering-extended-gui-2.svg",
+        "caption": "Kitchen and dispatch queue — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -4328,6 +5048,16 @@
       {
         "src": "/assets/case-studies/reservationtrack-telegram-booking-ui-concept.svg",
         "caption": "ReservationTrack — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/reservationtrack-telegram-booking-extended-gui-1.svg",
+        "caption": "Booking reference lookup — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/reservationtrack-telegram-booking-extended-gui-2.svg",
+        "caption": "Booking confirmation and integration — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -4356,6 +5086,16 @@
         "src": "/assets/case-studies/aurora-pier-led-lamp-cad-ui-concept.svg",
         "caption": "Aurora Pier — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/aurora-pier-led-lamp-cad-extended-gui-1.svg",
+        "caption": "Parametric LED lamp modeling — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/aurora-pier-led-lamp-cad-extended-gui-2.svg",
+        "caption": "Print part and assembly review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -4383,6 +5123,16 @@
         "src": "/assets/case-studies/catalog-manager-json-import-ui-concept.svg",
         "caption": "Catalog Manager — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/catalog-manager-json-import-extended-gui-1.svg",
+        "caption": "SKU import preview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/catalog-manager-json-import-extended-gui-2.svg",
+        "caption": "Catalog audit and undo review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -4408,6 +5158,16 @@
       {
         "src": "/assets/case-studies/precision-retouch-studio-ui-concept.svg",
         "caption": "Precision Retouch — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/precision-retouch-studio-extended-gui-1.svg",
+        "caption": "Protected-region jewelry retouch — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/precision-retouch-studio-extended-gui-2.svg",
+        "caption": "Before and after retouch review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -4435,6 +5195,16 @@
         "src": "/assets/case-studies/property-screening-pilot-ui-concept.svg",
         "caption": "Property Review — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/property-screening-pilot-extended-gui-1.svg",
+        "caption": "Synthetic parcel screening workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/property-screening-pilot-extended-gui-2.svg",
+        "caption": "Evidence and review desk — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -4460,6 +5230,16 @@
       {
         "src": "/assets/case-studies/truckflow-delivery-tipping-ui-concept.svg",
         "caption": "TruckFlow — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/truckflow-delivery-tipping-extended-gui-1.svg",
+        "caption": "Delivery and driver tracking — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/truckflow-delivery-tipping-extended-gui-2.svg",
+        "caption": "Delivery completion & cash tip record — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]
@@ -4487,6 +5267,16 @@
         "src": "/assets/case-studies/frameforge-studio-ui-concept.svg",
         "caption": "FrameForge Studio — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
         "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/frameforge-studio-extended-gui-1.svg",
+        "caption": "Storyboard and scene authoring — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/frameforge-studio-extended-gui-2.svg",
+        "caption": "Scene continuity review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -4513,6 +5303,16 @@
       {
         "src": "/assets/case-studies/schedulepilot-excel-agent-ui-concept.svg",
         "caption": "SchedulePilot — original illustrative GUI concept with fictional/demo data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/schedulepilot-excel-agent-extended-gui-1.svg",
+        "caption": "Workbook schedule mapping — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/schedulepilot-excel-agent-extended-gui-2.svg",
+        "caption": "Schedule conflict and export concept — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
         "kind": "concept"
       }
     ]

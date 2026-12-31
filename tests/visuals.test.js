@@ -9,7 +9,7 @@ test('all project dossiers reference distinct, valid UI assets with honest sourc
     assert.ok(v.src.startsWith(prefix));assert.match(v.src.slice(prefix.length),/^[a-z0-9-]+[.](png|jpg|svg)$/);
     assert.ok(v.caption?.trim());assert.ok(['concept','demo','diagram'].includes(v.kind));
     assert.ok(!seen.has(v.src));seen.add(v.src);assert.ok(existsSync(new URL('..'+v.src,import.meta.url)),v.src);
-  }} assert.equal(seen.size,299);
+  }} assert.equal(seen.size,459);
 });
 test('both themes render the project gallery, cover and frame count',()=>{
   for(const path of ['../app.js','../themes/studio/app.js']){
@@ -23,7 +23,7 @@ test('six priority and fifteen additional cases are explicitly evidence-bounded,
   assert.deepEqual(records.slice(0,6).map(p=>p.id),addedIds.slice(0,6));
   assert.deepEqual(records.slice(-15).map(p=>p.id),addedIds.slice(6));
   assert.ok(records.slice(0,6).every(p=>p.category==='Value Added Projects'));
-  for(const id of addedIds){const p=records.find(x=>x.id===id);assert.ok(p.role&&p.evidence&&p.limitations,id);assert.equal(p.visuals.length,1,id);assert.equal(p.visuals[0].kind,'concept',id);assert.match(p.visuals[0].caption,/not a verified screenshot/i,id);const image=readFileSync(new URL('..'+p.visuals[0].src,import.meta.url),'utf8');assert.match(image,/ILLUSTRATIVE UI • DEMO DATA/,id);assert.match(image,/Synthetic data • not a verified app screenshot/,id);}
+  for(const id of addedIds){const p=records.find(x=>x.id===id);assert.ok(p.role&&p.evidence&&p.limitations,id);assert.equal(p.visuals.length,3,id);assert.equal(p.visuals[0].kind,'concept',id);assert.match(p.visuals[0].caption,/not a verified screenshot/i,id);const image=readFileSync(new URL('..'+p.visuals[0].src,import.meta.url),'utf8');assert.match(image,/ILLUSTRATIVE UI • DEMO DATA/,id);assert.match(image,/Synthetic data • not a verified app screenshot/,id);}
 });
 
 test('frame count grammar and exhausted filter buttons work in both themes',()=>{
