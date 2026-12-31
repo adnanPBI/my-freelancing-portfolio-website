@@ -6,9 +6,9 @@ const selected=["claude-nav-ledger-cmf", "claude-math-alarm", "claude-docket-del
 const prior=["claude-lawn-tractor-cad", "claude-excel-map-studio", "claude-android-cpu-monitor", "claude-fleet-equipment-strategy", "claude-b2b-price-monitor", "claude-banner-configurator", "claude-chameleon-os-fintech", "claude-multiengine-ocr-studio", "claude-dicom-viewer", "claude-rfid-manager"];
 test('all 49 distinct selected cases and ten prior Claude cases exist once',()=>{
  assert.equal(selected.length,49);assert.equal(prior.length,10);
- for(const id of [...selected,...prior]){const m=cases.filter(p=>p.id===id);assert.equal(m.length,1,id);const p=m[0];assert.ok(p.role&&p.evidence&&p.limitations,id);assert.equal(p.visuals.length,2,id);for(const v of p.visuals)assert.ok(existsSync(new URL('..'+v.src,import.meta.url)),v.src);}
+ for(const id of [...selected,...prior]){const m=cases.filter(p=>p.id===id);assert.equal(m.length,1,id);const p=m[0];assert.ok(p.role&&p.evidence&&p.limitations,id);assert.equal(p.visuals.length,selected.includes(id)?3:2,id);for(const v of p.visuals)assert.ok(existsSync(new URL('..'+v.src,import.meta.url)),v.src);}
  assert.ok(!cases.some(p=>p.id==='claude-iphone-dish-scanning'));
 });
 test('selected UI illustrations are evidence-bounded and unique',()=>{
- const set=new Set();for(const id of selected){const p=cases.find(x=>x.id===id);assert.deepEqual(p.visuals.map(v=>v.kind),['concept','diagram']);assert.match(p.visuals[0].caption,/not a verified screenshot/i);for(const v of p.visuals){assert.ok(!set.has(v.src));set.add(v.src);const s=readFileSync(new URL('..'+v.src,import.meta.url),'utf8');assert.match(s,/ILLUSTRATIVE PROJECT CONCEPT/);assert.match(s,/SYNTHETIC SAMPLE DATA/);assert.doesNotMatch(s,/<script|<foreignObject/i);}}assert.equal(set.size,98);
+ const set=new Set();for(const id of selected){const p=cases.find(x=>x.id===id);assert.deepEqual(p.visuals.map(v=>v.kind),['concept','concept','concept']);assert.match(p.visuals[0].caption,/not a verified screenshot/i);for(const v of p.visuals){assert.ok(!set.has(v.src));set.add(v.src);const s=readFileSync(new URL('..'+v.src,import.meta.url),'utf8');assert.match(s,/ILLUSTRATIVE PROJECT CONCEPT/);assert.match(s,/SYNTHETIC SAMPLE DATA/);assert.doesNotMatch(s,/<script|<foreignObject/i);}}assert.equal(set.size,147);
 });

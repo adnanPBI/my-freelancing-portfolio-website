@@ -490,9 +490,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-nav-ledger-cmf-workflow.svg",
-        "caption": "NAV Ledger | Chile Fund History Workbook Automation — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-nav-ledger-cmf-gui-frame-2.svg",
+        "caption": "Fund series mapping — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-nav-ledger-cmf-gui-frame-3.svg",
+        "caption": "Workbook audit — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -521,9 +526,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-math-alarm-workflow.svg",
-        "caption": "Math Alarm | Flutter Challenge Clock — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-math-alarm-gui-frame-2.svg",
+        "caption": "Alarm schedule editor — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-math-alarm-gui-frame-3.svg",
+        "caption": "Solve to dismiss — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -552,9 +562,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-docket-delivery-workflow.svg",
-        "caption": "Docket | Delivery & Driver Verification Platform — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-docket-delivery-gui-frame-2.svg",
+        "caption": "Driver document verification — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-docket-delivery-gui-frame-3.svg",
+        "caption": "Delivery job details — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -584,9 +599,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-reelhouse-vod-workflow.svg",
-        "caption": "Reelhouse | Video-on-Demand TV Platform — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-reelhouse-vod-gui-frame-2.svg",
+        "caption": "TV catalog browser — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-reelhouse-vod-gui-frame-3.svg",
+        "caption": "Entitlement & playback screen — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -615,9 +635,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-survey-solver-workflow.svg",
-        "caption": "SurveyLogic | Questionnaire Validation & Test Planner — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-survey-solver-gui-frame-2.svg",
+        "caption": "Question branching editor — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-survey-solver-gui-frame-3.svg",
+        "caption": "Scenario coverage — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -646,9 +671,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-blender-render-batch-workflow.svg",
-        "caption": "RenderBatch | Blender Product Rendering Automation — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-blender-render-batch-gui-frame-2.svg",
+        "caption": "Camera & scene setup — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-blender-render-batch-gui-frame-3.svg",
+        "caption": "Render batch review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -677,9 +707,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-retail-rewards-identity-workflow.svg",
-        "caption": "Retail Rewards | POS & Loyalty Naming Study — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-retail-rewards-identity-gui-frame-2.svg",
+        "caption": "POS checkout concept — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-retail-rewards-identity-gui-frame-3.svg",
+        "caption": "Loyalty member preview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -709,9 +744,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-railcall-crm-workflow-workflow.svg",
-        "caption": "RailCall | CRM Module & Workflow Scaffold — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-railcall-crm-workflow-gui-frame-2.svg",
+        "caption": "CRM module configuration — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-railcall-crm-workflow-gui-frame-3.svg",
+        "caption": "Integration checklist — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -741,9 +781,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-crm-inventory-xero-workflow.svg",
-        "caption": "TradeDesk CRM | Sales, Inventory & Invoicing — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-crm-inventory-xero-gui-frame-2.svg",
+        "caption": "Sales & invoice editor — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-crm-inventory-xero-gui-frame-3.svg",
+        "caption": "Accounting sync log — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -773,9 +818,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-fb-page-scheduler-workflow.svg",
-        "caption": "PageScheduler | Multi-Page Social Publishing — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-fb-page-scheduler-gui-frame-2.svg",
+        "caption": "Multi-page content calendar — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-fb-page-scheduler-gui-frame-3.svg",
+        "caption": "Publishing status desk — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -804,9 +854,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-whatsapp-auction-workflow.svg",
-        "caption": "BidLine | WhatsApp Auction Backend — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-whatsapp-auction-gui-frame-2.svg",
+        "caption": "Auction lot administration — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-whatsapp-auction-gui-frame-3.svg",
+        "caption": "Bid event audit — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -836,9 +891,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-appointment-workflow-audit-workflow.svg",
-        "caption": "AppointmentFlow | Medical Appointment Workflow Review — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-appointment-workflow-audit-gui-frame-2.svg",
+        "caption": "Appointment state inspector — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-appointment-workflow-audit-gui-frame-3.svg",
+        "caption": "Document delivery audit — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -868,9 +928,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-android-voice-campaign-review-workflow.svg",
-        "caption": "Voice Campaign | Android Communication Workflow — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-android-voice-campaign-review-gui-frame-2.svg",
+        "caption": "Campaign state audit — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-android-voice-campaign-review-gui-frame-3.svg",
+        "caption": "Campaign terminal states — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -901,9 +966,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-social-management-workflow.svg",
-        "caption": "SocialOps | Multi-Platform Publishing System — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-social-management-gui-frame-2.svg",
+        "caption": "Cross-channel publishing editor — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-social-management-gui-frame-3.svg",
+        "caption": "Publishing worker console — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -934,9 +1004,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-medical-alignment-poc-workflow.svg",
-        "caption": "Align3D | DICOM & STL Registration Prototype — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-medical-alignment-poc-gui-frame-2.svg",
+        "caption": "DICOM & mesh registration workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-medical-alignment-poc-gui-frame-3.svg",
+        "caption": "Registration comparison — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -965,9 +1040,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-hotel-extension-workflow.svg",
-        "caption": "HotelBridge | Hotel Operations Browser Integration — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-hotel-extension-gui-frame-2.svg",
+        "caption": "Room operations workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-hotel-extension-gui-frame-3.svg",
+        "caption": "Browser integration settings — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -996,9 +1076,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-hearcheck-web-workflow.svg",
-        "caption": "HearCheck | Browser Hearing Screening App — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-hearcheck-web-gui-frame-2.svg",
+        "caption": "Screening preparation — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-hearcheck-web-gui-frame-3.svg",
+        "caption": "Hearing response summary — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1028,9 +1113,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-guiascan-fuel-ocr-workflow.svg",
-        "caption": "GuíaScan | Fuel Logistics OCR PWA — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-guiascan-fuel-ocr-gui-frame-2.svg",
+        "caption": "Fuel document capture — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-guiascan-fuel-ocr-gui-frame-3.svg",
+        "caption": "Extracted logistics fields — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1060,9 +1150,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-youtube-sdk-roadmap-workflow.svg",
-        "caption": "PlayerKit | Android YouTube Module Architecture — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-youtube-sdk-roadmap-gui-frame-2.svg",
+        "caption": "Android player component sandbox — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-youtube-sdk-roadmap-gui-frame-3.svg",
+        "caption": "Player event inspector — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1092,9 +1187,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-court-pdf-desktop-workflow.svg",
-        "caption": "CaseDesk | Court Document Processing Desktop — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-court-pdf-desktop-gui-frame-2.svg",
+        "caption": "Case file import queue — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-court-pdf-desktop-gui-frame-3.svg",
+        "caption": "PDF processing detail — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1124,9 +1224,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-vehicle-turnover-ocr-workflow.svg",
-        "caption": "VehicleTurn | Desktop Turnover OCR System — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-vehicle-turnover-ocr-gui-frame-2.svg",
+        "caption": "Vehicle intake capture — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-vehicle-turnover-ocr-gui-frame-3.svg",
+        "caption": "Turnover audit desk — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1157,9 +1262,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-engagement-agent-workflow.svg",
-        "caption": "EngageFlow | AI Customer Engagement Architecture — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-engagement-agent-gui-frame-2.svg",
+        "caption": "Knowledge source manager — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-engagement-agent-gui-frame-3.svg",
+        "caption": "Agent review queue — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1189,9 +1299,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-voip-architecture-workflow.svg",
-        "caption": "SIP Connect | VoIP Readiness & Integration Study — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-voip-architecture-gui-frame-2.svg",
+        "caption": "SIP account readiness — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-voip-architecture-gui-frame-3.svg",
+        "caption": "Call acceptance checklist — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1222,9 +1337,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-student-observation-workflow-workflow.svg",
-        "caption": "Classroom Notes | Student Observation Workflow — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-student-observation-workflow-gui-frame-2.svg",
+        "caption": "Observation entry table — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-student-observation-workflow-gui-frame-3.svg",
+        "caption": "Teacher filter & paging — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1255,9 +1375,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-dxf-aluminum-profile-workflow.svg",
-        "caption": "ProfileCheck | Automated DXF Aluminum Profile Analysis — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-dxf-aluminum-profile-gui-frame-2.svg",
+        "caption": "Profile contour inspector — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-dxf-aluminum-profile-gui-frame-3.svg",
+        "caption": "Geometry validation desk — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1286,9 +1411,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-transactional-email-platform-workflow.svg",
-        "caption": "MailFlow | Transactional Email Platform Architecture — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-transactional-email-platform-gui-frame-2.svg",
+        "caption": "Template composer — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-transactional-email-platform-gui-frame-3.svg",
+        "caption": "Message delivery audit — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1318,9 +1448,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-pyqt-inventory-desktop-workflow.svg",
-        "caption": "StockDesk | PyQt6 Inventory Management Tool — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-pyqt-inventory-desktop-gui-frame-2.svg",
+        "caption": "Inventory movement editor — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-pyqt-inventory-desktop-gui-frame-3.svg",
+        "caption": "Stock overview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1350,9 +1485,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-email-db-automation-workflow.svg",
-        "caption": "InboxBridge | Email-to-Database Template Automation — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-email-db-automation-gui-frame-2.svg",
+        "caption": "Template mapping studio — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-email-db-automation-gui-frame-3.svg",
+        "caption": "Extraction review queue — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1382,9 +1522,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-micro-influencer-marketplace-workflow.svg",
-        "caption": "CreatorMarket | Micro-Influencer Marketplace — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-micro-influencer-marketplace-gui-frame-2.svg",
+        "caption": "Creator discovery & filters — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-micro-influencer-marketplace-gui-frame-3.svg",
+        "caption": "Campaign workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1413,9 +1558,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-commercial-property-planning-workflow.svg",
-        "caption": "PropertyDesk | Commercial Property Management Study — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-commercial-property-planning-gui-frame-2.svg",
+        "caption": "Lease and tenant register — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-commercial-property-planning-gui-frame-3.svg",
+        "caption": "Property operations ledger — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1446,9 +1596,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-ebay-excel-sync-workflow.svg",
-        "caption": "ListingSync | eBay Excel Data Integration — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-ebay-excel-sync-gui-frame-2.svg",
+        "caption": "Workbook item mapping — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-ebay-excel-sync-gui-frame-3.svg",
+        "caption": "Sync change review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1478,9 +1633,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-retail-commerce-ai-workflow.svg",
-        "caption": "Retail Commerce | E-Commerce & AI Inventory Study — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-retail-commerce-ai-gui-frame-2.svg",
+        "caption": "Storefront & product detail — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-retail-commerce-ai-gui-frame-3.svg",
+        "caption": "Inventory insight review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1509,9 +1669,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-mining-truck-dispatch-workflow.svg",
-        "caption": "DispatchBoard | Truck Loading & Mining Logistics Study — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-mining-truck-dispatch-gui-frame-2.svg",
+        "caption": "Truck loading record — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-mining-truck-dispatch-gui-frame-3.svg",
+        "caption": "Dispatch queue & offline review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1542,9 +1707,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-n8n-document-routing-workflow.svg",
-        "caption": "DocRouter | n8n Email & Drive Workflow — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-n8n-document-routing-gui-frame-2.svg",
+        "caption": "Document routing editor — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-n8n-document-routing-gui-frame-3.svg",
+        "caption": "Manual review inbox — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1574,9 +1744,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-trading-order-adapter-workflow.svg",
-        "caption": "OrderBridge | C# Trading API Adapter Study — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-trading-order-adapter-gui-frame-2.svg",
+        "caption": "Order schema mapping concept — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-trading-order-adapter-gui-frame-3.svg",
+        "caption": "Adapter diagnostics — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1606,9 +1781,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-fullscreen-overlay-workflow.svg",
-        "caption": "FocusOverlay | Fullscreen Desktop Overlay Prototype — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-fullscreen-overlay-gui-frame-2.svg",
+        "caption": "Overlay appearance editor — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-fullscreen-overlay-gui-frame-3.svg",
+        "caption": "Focus-preserving preview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1638,9 +1818,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-offline-course-assistant-workflow.svg",
-        "caption": "StudyVault | Offline Technical Notes Assistant — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-offline-course-assistant-gui-frame-2.svg",
+        "caption": "Local notes library — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-offline-course-assistant-gui-frame-3.svg",
+        "caption": "Technical notes assistant — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1670,9 +1855,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-whatsapp-ocr-setup-workflow.svg",
-        "caption": "MessageScan | WhatsApp OCR Deployment Guide — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-whatsapp-ocr-setup-gui-frame-2.svg",
+        "caption": "OCR message integration setup — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-whatsapp-ocr-setup-gui-frame-3.svg",
+        "caption": "Field extraction & routing review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1702,9 +1892,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-match-stream-audit-workflow.svg",
-        "caption": "StreamCapture | Match Recording Codebase Audit — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-match-stream-audit-gui-frame-2.svg",
+        "caption": "Recording job inspector — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-match-stream-audit-gui-frame-3.svg",
+        "caption": "Codebase readiness checklist — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1733,9 +1928,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-pdf-epub-converter-workflow.svg",
-        "caption": "BookConvert | PDF-to-EPUB Converter — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-pdf-epub-converter-gui-frame-2.svg",
+        "caption": "PDF chapter import — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-pdf-epub-converter-gui-frame-3.svg",
+        "caption": "EPUB reader preview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1765,9 +1965,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-pdf-checkbox-extension-workflow.svg",
-        "caption": "PDF FormKit | Multi-Value Checkbox Extension — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-pdf-checkbox-extension-gui-frame-2.svg",
+        "caption": "PDF form editor — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-pdf-checkbox-extension-gui-frame-3.svg",
+        "caption": "Form value persistence review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1796,9 +2001,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-twilio-webhook-workflow.svg",
-        "caption": "WebhookDesk | Twilio SMS Integration Setup — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-twilio-webhook-gui-frame-2.svg",
+        "caption": "Webhook endpoint setup — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-twilio-webhook-gui-frame-3.svg",
+        "caption": "Webhook request log — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1828,9 +2038,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-customer-messaging-study-workflow.svg",
-        "caption": "Customer Notify | Excel Contact Messaging Prototype — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-customer-messaging-study-gui-frame-2.svg",
+        "caption": "Customer notification draft — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-customer-messaging-study-gui-frame-3.svg",
+        "caption": "Notification approval queue — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1860,9 +2075,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-metal-assembly-comparison-workflow.svg",
-        "caption": "MetalInspect | Assembly Photo Difference Detector — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-metal-assembly-comparison-gui-frame-2.svg",
+        "caption": "Assembly image registration — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-metal-assembly-comparison-gui-frame-3.svg",
+        "caption": "Difference overlay review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1891,9 +2111,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-electrical-symbol-detector-workflow.svg",
-        "caption": "CircuitMark | Electrical Symbol Detection in PDF Drawings — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-electrical-symbol-detector-gui-frame-2.svg",
+        "caption": "PDF drawing symbol review — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-electrical-symbol-detector-gui-frame-3.svg",
+        "caption": "Benchmark comparison — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1923,9 +2148,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-gemini-kotlin-ocr-workflow.svg",
-        "caption": "LayoutOCR | Android Kotlin Document OCR — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-gemini-kotlin-ocr-gui-frame-2.svg",
+        "caption": "Document scanning preview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-gemini-kotlin-ocr-gui-frame-3.svg",
+        "caption": "Structured OCR fields — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1957,9 +2187,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-serpentine-fea-study-workflow.svg",
-        "caption": "Serpentine FEA | Nonlinear Interconnect Modeling — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-serpentine-fea-study-gui-frame-2.svg",
+        "caption": "Interconnect geometry & parameters — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-serpentine-fea-study-gui-frame-3.svg",
+        "caption": "Simulation sweep viewer — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -1990,9 +2225,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-deepseek-ocr-mobile-workflow.svg",
-        "caption": "DeepSeek OCR | Mobile & Browser Quantization Study — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-deepseek-ocr-mobile-gui-frame-2.svg",
+        "caption": "Quantization packaging workbench — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-deepseek-ocr-mobile-gui-frame-3.svg",
+        "caption": "Local OCR runtime study — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -2023,9 +2263,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-paddleocr-vl-mobile-workflow.svg",
-        "caption": "PaddleOCR-VL | Low-Bit Mobile Deployment Study — conceptual technical workflow and documented delivery boundaries",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-paddleocr-vl-mobile-gui-frame-2.svg",
+        "caption": "Model conversion package — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-paddleocr-vl-mobile-gui-frame-3.svg",
+        "caption": "Mobile document preview — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3615,9 +3860,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-opera-job-swap-platform-workflow.svg",
-        "caption": "Swap directory — illustrative technical workflow; no production execution implied.",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-opera-job-swap-platform-gui-frame-2.svg",
+        "caption": "Workplace directory filters — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-job-swap-platform-gui-frame-3.svg",
+        "caption": "Administration review workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3646,9 +3896,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-opera-managed-it-support-website-workflow.svg",
-        "caption": "Your IT team — illustrative technical workflow; no production execution implied.",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-opera-managed-it-support-website-gui-frame-2.svg",
+        "caption": "Managed service discovery — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-managed-it-support-website-gui-frame-3.svg",
+        "caption": "Consultation request screen — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3677,9 +3932,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-opera-water-tank-pump-simulation-workflow.svg",
-        "caption": "Tank simulator — illustrative technical workflow; no production execution implied.",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-opera-water-tank-pump-simulation-gui-frame-2.svg",
+        "caption": "Tank threshold setup — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-water-tank-pump-simulation-gui-frame-3.svg",
+        "caption": "Pump state and level trend — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3708,9 +3968,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-opera-native-android-iptv-player-workflow.svg",
-        "caption": "Live & on demand — illustrative technical workflow; no production execution implied.",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-opera-native-android-iptv-player-gui-frame-2.svg",
+        "caption": "Live television guide — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-native-android-iptv-player-gui-frame-3.svg",
+        "caption": "VOD watch screen — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3739,9 +4004,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-opera-windows-digital-signage-player-workflow.svg",
-        "caption": "Signage control — illustrative technical workflow; no production execution implied.",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-opera-windows-digital-signage-player-gui-frame-2.svg",
+        "caption": "Playlist and schedule editor — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-windows-digital-signage-player-gui-frame-3.svg",
+        "caption": "Signage pilot monitoring — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3770,9 +4040,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-opera-linkedin-post-drafting-workflow.svg",
-        "caption": "Draft workspace — illustrative technical workflow; no production execution implied.",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-opera-linkedin-post-drafting-gui-frame-2.svg",
+        "caption": "Draft editing workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-linkedin-post-drafting-gui-frame-3.svg",
+        "caption": "Human approval inbox — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3801,9 +4076,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-opera-ios-appsflyer-google-ads-workflow.svg",
-        "caption": "Campaign readiness — illustrative technical workflow; no production execution implied.",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-opera-ios-appsflyer-google-ads-gui-frame-2.svg",
+        "caption": "App attribution event mapping — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-ios-appsflyer-google-ads-gui-frame-3.svg",
+        "caption": "Campaign readiness checklist — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
@@ -3832,9 +4112,14 @@
         "kind": "concept"
       },
       {
-        "src": "/assets/case-studies/claude-opera-windows-xlsx-encryption-utility-workflow.svg",
-        "caption": "Workbook protection — illustrative technical workflow; no production execution implied.",
-        "kind": "diagram"
+        "src": "/assets/case-studies/claude-opera-windows-xlsx-encryption-utility-gui-frame-2.svg",
+        "caption": "Workbook protection setup — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-windows-xlsx-encryption-utility-gui-frame-3.svg",
+        "caption": "Recovery verification workspace — project-specific illustrative GUI concept using synthetic sample data; not a verified screenshot.",
+        "kind": "concept"
       }
     ]
   },
