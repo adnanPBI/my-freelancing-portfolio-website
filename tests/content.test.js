@@ -9,8 +9,8 @@ const load=(p)=>fs.readFileSync(path.join(root,p),'utf8');
 
 test('entire categorized portfolio and artwork are present',()=>{
   const projects=JSON.parse(load('projects.json'));
-  assert.equal(projects.length,80);
-  assert.equal(new Set(projects.map(p=>p.id)).size,80);
+  assert.equal(projects.length,139);
+  assert.equal(new Set(projects.map(p=>p.id)).size,139);
   assert.equal(new Set(projects.map(p=>p.category)).size,9);
   for(const p of projects){
     assert.ok(p.title && p.summary && p.approach && p.challenge && p.stage, p.id);

@@ -159,6 +159,1877 @@
     ]
   },
   {
+    "id": "claude-lawn-tractor-cad",
+    "title": "Lawn Tractor | Blender Engineering Concept",
+    "category": "Web & Immersive 3D",
+    "summary": "Mechanical concept visualization with a Blender assembly, GLB handoff and subsystem design review.",
+    "stack": [
+      "Blender",
+      "GLB",
+      "Mechanical CAD concept"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Show the mower assembly, deck drive, chute path and collection-related features while retaining clear safety-review boundaries.",
+    "approach": "Organized a concept assembly and multiple render viewpoints, including clean-out hatch and rear deflector. The documented discussion included an interlock logic change.",
+    "role": "3D mechanical concept / assembly visualization",
+    "evidence": "BLEND and GLB attachments, multiple JPG detail render filenames and a safety-design document were observed in the project conversation. The original models were not opened in this review.",
+    "limitations": "Illustrative gallery is newly authored, not a recovered model. Physical blade stop time, thrown-object risks, structural design and machinery compliance remain untested.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-lawn-tractor-assembly.svg",
+        "caption": "Lawn Tractor | Blender Engineering Concept — Project-specific illustrative workspace / synthetic data",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-lawn-tractor-workflow.svg",
+        "caption": "Lawn Tractor | Blender Engineering Concept — Architecture and workflow illustration / documented delivery boundaries",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "claude-excel-map-studio",
+    "title": "Excel Map Studio | Desktop Geospatial Tool",
+    "category": "Desktop & Security",
+    "summary": "Python desktop map-tool source for spreadsheet-based 3D bar visualization and optional geographic basemaps.",
+    "stack": [
+      "Python",
+      "Excel",
+      "Cartopy",
+      "Natural Earth"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Visualize tabular location data and retain map settings without insisting on a live mapping service.",
+    "approach": "The documented implementation added a Cartopy/Natural Earth basemap, saved its enable/disable setting with each map, fit the visible point extent and degraded gracefully when the basemap was unavailable.",
+    "role": "Python desktop application development",
+    "evidence": "A Type mapper Python code artifact and updated basemap instructions were observed.",
+    "limitations": "Original source artifact was not executed in this review; Windows runtime, installer and physical deployment unverified. Maps and plotted values are illustrative.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-excel-mapper-workspace.svg",
+        "caption": "Excel Map Studio | Desktop Geospatial Tool — Project-specific illustrative workspace / synthetic data",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-excel-mapper-workflow.svg",
+        "caption": "Excel Map Studio | Desktop Geospatial Tool — Architecture and workflow illustration / documented delivery boundaries",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "claude-android-cpu-monitor",
+    "title": "Android CPU Monitor | Native App Prototype",
+    "category": "Mobile & Cross-platform",
+    "summary": "Tauri mobile telemetry prototype with Android plugin and release-engineering preparation.",
+    "stack": [
+      "Tauri",
+      "Rust",
+      "Kotlin",
+      "Android"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Prepare a native Android monitor for package identity, build signing and 16 KB library alignment.",
+    "approach": "Documented package-rename tooling, Android 34 plugin compilation, linker flags for Rust targets and a shared library alignment-check script.",
+    "role": "Cross-platform / Android build engineering",
+    "evidence": "CPU Monitor Tauri ZIP was observed; the historical conversation reports an Android 34 plugin compile and pass/fail alignment fixtures.",
+    "limitations": "Real device telemetry, finalized signed AAB, release performance and Play Console approval not independently verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-android-cpu-monitor-screens.svg",
+        "caption": "Android CPU Monitor | Native App Prototype — Project-specific illustrative workspace / synthetic data",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-android-cpu-monitor-release.svg",
+        "caption": "Android CPU Monitor | Native App Prototype — Architecture and workflow illustration / documented delivery boundaries",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "claude-fleet-equipment-strategy",
+    "title": "SiteFleet | Equipment Intelligence Platform",
+    "category": "Architecture & Audits",
+    "summary": "Technical design for an equipment, tracking, rental and operations platform.",
+    "stack": [
+      "Multi-tenant SaaS",
+      "Telemetry",
+      "Fleet operations",
+      "Architecture"
+    ],
+    "stage": "Architecture",
+    "featured": false,
+    "challenge": "Define a scalable technical submission for owned, rented-in and rented-out equipment across projects and maintenance operations.",
+    "approach": "Proposed architecture and workflow for asset lifecycle, telemetry, projects, maintenance, logistics, rental and billing capabilities.",
+    "role": "Solution architecture / technical specification",
+    "evidence": "Fleet Platform Technical Submission document attachment was visible, alongside related design activity.",
+    "limitations": "Architecture and illustrative UI only. No live trackers, billing system, real customer data or production deployment established.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-fleet-platform-workspace.svg",
+        "caption": "SiteFleet | Equipment Intelligence Platform — Project-specific illustrative workspace / synthetic data",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-fleet-platform-architecture.svg",
+        "caption": "SiteFleet | Equipment Intelligence Platform — Architecture and workflow illustration / documented delivery boundaries",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "claude-b2b-price-monitor",
+    "title": "PriceWatch | B2B Export Monitoring",
+    "category": "Automation & Integrations",
+    "summary": "Configurable export-driven price monitoring and freshness checks for a B2B portal.",
+    "stack": [
+      "Python",
+      "File-driven automation",
+      "Data validation"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Distinguish genuine item-price changes from stale or malformed exports before review.",
+    "approach": "Documented filename date parsing, timestamp fallback with warnings, configurable maximum age and a file-driven run workflow.",
+    "role": "Automation engineering",
+    "evidence": "Price monitor ZIP attachment and synthetic-inbox handoff instructions observed in the conversation.",
+    "limitations": "Actual client export cadence, real portal data, production scheduler and field validation not established.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-b2b-price-monitor-dashboard.svg",
+        "caption": "PriceWatch | B2B Export Monitoring — Project-specific illustrative workspace / synthetic data",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-b2b-price-monitor-workflow.svg",
+        "caption": "PriceWatch | B2B Export Monitoring — Architecture and workflow illustration / documented delivery boundaries",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "claude-banner-configurator",
+    "title": "Banner Lab | Custom Order Configurator",
+    "category": "Web & Immersive 3D",
+    "summary": "Responsive custom banner configuration with artwork preview, material constraints and quote interaction.",
+    "stack": [
+      "Responsive web UI",
+      "File upload",
+      "Pricing state"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Help customers configure banner dimensions and artwork while preserving accurate, responsive pricing feedback.",
+    "approach": "The v3 handoff documented range validation, a mobile sticky price bar, cancellation of stale pricing requests, drag-and-drop artwork, dark mode and reduced-motion support.",
+    "role": "Web experience / ordering interaction design",
+    "evidence": "Banner configurator v3 ZIP attachment observed with a documented feature change list.",
+    "limitations": "Real browser rendering, mobile device verification, production pricing and checkout were not confirmed.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-banner-configurator-workspace.svg",
+        "caption": "Banner Lab | Custom Order Configurator — Project-specific illustrative workspace / synthetic data",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-banner-configurator-mobile-flow.svg",
+        "caption": "Banner Lab | Custom Order Configurator — Architecture and workflow illustration / documented delivery boundaries",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "claude-chameleon-os-fintech",
+    "title": "Chameleon OS | Adaptive Fintech UI",
+    "category": "Blockchain & Fintech",
+    "summary": "Persona-aware fintech interface exploration packaged for Figma import.",
+    "stack": [
+      "HTML",
+      "CSS",
+      "Figma handoff",
+      "Design system"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Develop distinct interface states for multiple personas while keeping a coherent visual system.",
+    "approach": "Prepared static persona screen states and HTML-to-Figma import instructions, with per-persona CSS classes and manual Figma variable-mode and prototype-link steps.",
+    "role": "Product UI design / Figma handoff",
+    "evidence": "Chameleon OS Figma-ready ZIP artifact observed; seven persona modes are documented in the import instructions.",
+    "limitations": "Illustrative independently authored gallery is not the original UI. Editable native Figma completion, live accounts, transactions and financial backend not established.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-chameleon-os-personas.svg",
+        "caption": "Chameleon OS | Adaptive Fintech UI — Project-specific illustrative workspace / synthetic data",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-chameleon-os-design-system.svg",
+        "caption": "Chameleon OS | Adaptive Fintech UI — Architecture and workflow illustration / documented delivery boundaries",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "claude-multiengine-ocr-studio",
+    "title": "OCR Studio | Multi-Engine Document Workbench",
+    "category": "AI & Computer Vision",
+    "summary": "PySide6 desktop and CLI document-processing study with multiple OCR engines and local structured extraction.",
+    "stack": [
+      "Python",
+      "PySide6",
+      "OCR",
+      "Local LLM"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Handle PDFs and image inputs with configurable preprocessing, text OCR and structured field presets.",
+    "approach": "Documented a three-engine setup, CUDA/driver checks, local llama-server field extraction, invoice presets and preprocessing options including deskew, contrast and sharpening.",
+    "role": "Document AI / Python tooling",
+    "evidence": "Python OCR CLI, PowerShell setup, requirements and README attachments were observed.",
+    "limitations": "Model installation, GUI runtime, field accuracy, throughput and real document acceptance were not independently verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-multiengine-ocr-workbench.svg",
+        "caption": "OCR Studio | Multi-Engine Document Workbench — Project-specific illustrative workspace / synthetic data",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-multiengine-ocr-pipeline.svg",
+        "caption": "OCR Studio | Multi-Engine Document Workbench — Architecture and workflow illustration / documented delivery boundaries",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "claude-dicom-viewer",
+    "title": "DICOM Viewer | .NET Imaging Workbench",
+    "category": "Desktop & Security",
+    "summary": "C# / WPF image viewer source-package review with image controls, measurement tools and metadata inspection.",
+    "stack": [
+      "C#",
+      ".NET",
+      "WPF",
+      "DICOM"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Present study images, window/level controls, measurements and searchable metadata in a desktop workflow.",
+    "approach": "Documented viewport state, bitmap-based histogram, window/level overlay, distance/angle/ellipse test coverage and a searchable tag browser with CSV export.",
+    "role": "Desktop imaging software development",
+    "evidence": "DicomViewer v2 final ZIP observed; 27 test definitions are described in the historical handoff.",
+    "limitations": "Test execution was not reproduced; no real patient information, medical device certification, diagnostic accuracy or clinical acceptance. Images are synthetic geometric phantoms.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-dicom-viewer-workspace.svg",
+        "caption": "DICOM Viewer | .NET Imaging Workbench — Project-specific illustrative workspace / synthetic data",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-dicom-viewer-workflow.svg",
+        "caption": "DICOM Viewer | .NET Imaging Workbench — Architecture and workflow illustration / documented delivery boundaries",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "claude-rfid-manager",
+    "title": "RFID Manager | Reader Analytics Desktop",
+    "category": "Desktop & Security",
+    "summary": "Windows .NET reader analytics source with a synthetic tag simulator, read rates, filtering and retention controls.",
+    "stack": [
+      "C#",
+      ".NET",
+      "RFID",
+      "Analytics"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Review tag-read events and reader KPIs with a simulator before connecting a physical RFID reader.",
+    "approach": "Documented EPC validation, unique-tag deduplication, rolling read-rate window, filtering by date/EPC/antenna, dwell-time analysis, configurable retention and export helpers.",
+    "role": "Windows desktop / device integration engineering",
+    "evidence": "ZebraRFIDManager Complete ZIP attachment observed; 50 test definitions described, including simulator lifecycle and KPI logic.",
+    "limitations": "Tests not independently executed; physical reader, driver, device reliability and production deployment remain unverified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-rfid-manager-dashboard.svg",
+        "caption": "RFID Manager | Reader Analytics Desktop — Project-specific illustrative workspace / synthetic data",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-rfid-manager-workflow.svg",
+        "caption": "RFID Manager | Reader Analytics Desktop — Architecture and workflow illustration / documented delivery boundaries",
+        "kind": "concept"
+      }
+    ]
+  },
+  {
+    "id": "claude-nav-ledger-cmf",
+    "title": "NAV Ledger | Chile Fund History Workbook Automation",
+    "category": "Blockchain & Fintech",
+    "summary": "Fund-series identification and repeatable NAV/FX workbook generation.",
+    "stack": [
+      "Python",
+      "Excel",
+      "Data validation"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Convert official NAV extracts into four-tab workbooks without inventing historical observations or currency rates.",
+    "approach": "A Python converter maps series, preserves raw input, applies date-aligned FX formulas and flags exceptions for review.",
+    "role": "Financial data engineering / workbook automation",
+    "evidence": "Source chat describes a draft summary and converter with synthetic CLP formula recalculation tests.",
+    "limitations": "Official CMF and Banco Central exports were unavailable; actual NAV history, USD conversion and final workbook acceptance were not verified.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-nav-ledger-cmf-workspace.svg",
+        "caption": "NAV Ledger | Chile Fund History Workbook Automation — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-nav-ledger-cmf-workflow.svg",
+        "caption": "NAV Ledger | Chile Fund History Workbook Automation — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-math-alarm",
+    "title": "Math Alarm | Flutter Challenge Clock",
+    "category": "Mobile & Cross-platform",
+    "summary": "Cross-platform alarm clock unlocked through arithmetic challenges.",
+    "stack": [
+      "Flutter",
+      "Dart",
+      "Mobile alarms"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Create a simple alarm workflow with repeat schedules and math-based dismissal.",
+    "approach": "Source package describes alarm creation, editing, deletion, weekday repetition and three challenge difficulties for four arithmetic operations.",
+    "role": "Mobile application engineering",
+    "evidence": "Flutter project ZIP was described in the chat.",
+    "limitations": "Flutter compilation and physical device testing were not run; iOS AlarmKit limitations remain.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-math-alarm-workspace.svg",
+        "caption": "Math Alarm | Flutter Challenge Clock — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-math-alarm-workflow.svg",
+        "caption": "Math Alarm | Flutter Challenge Clock — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-docket-delivery",
+    "title": "Docket | Delivery & Driver Verification Platform",
+    "category": "Web & Immersive 3D",
+    "summary": "Installable delivery marketplace with driver document review.",
+    "stack": [
+      "PWA",
+      "Web backend",
+      "API tests"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Coordinate deliveries, customer ordering and driver eligibility review.",
+    "approach": "One installable web app includes customer, driver and administrator flows; document upload, review, assignment, job acceptance and delivery confirmation.",
+    "role": "Web application / interactive UI engineering",
+    "evidence": "Source archive and automated API tests for eligibility blocking, document approval and delivery PIN were described.",
+    "limitations": "Browser and handset UI, app-store packaging, applicable age verification and local delivery compliance remain unverified.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-docket-delivery-workspace.svg",
+        "caption": "Docket | Delivery & Driver Verification Platform — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-docket-delivery-workflow.svg",
+        "caption": "Docket | Delivery & Driver Verification Platform — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-reelhouse-vod",
+    "title": "Reelhouse | Video-on-Demand TV Platform",
+    "category": "Web & Immersive 3D",
+    "summary": "TV streaming catalog and synthetic CMS contract integration.",
+    "stack": [
+      "Android TV",
+      "Roku",
+      "Node.js",
+      "HLS/DASH"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Wire a TV application and channel to a consistent media catalog and entitlement service.",
+    "approach": "A mock CMS contract covers catalog, signed stream metadata, subscription/rental entitlement and purchase requests; Android TV catalog integration was described.",
+    "role": "Web application / interactive UI engineering",
+    "evidence": "Mock CMS tests and Android TV/Roku source archives were described.",
+    "limitations": "Real CMS field mapping, signed stream enforcement, Roku update, native compilation and live store billing remain unverified.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-reelhouse-vod-workspace.svg",
+        "caption": "Reelhouse | Video-on-Demand TV Platform — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-reelhouse-vod-workflow.svg",
+        "caption": "Reelhouse | Video-on-Demand TV Platform — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-survey-solver",
+    "title": "SurveyLogic | Questionnaire Validation & Test Planner",
+    "category": "Automation & Integrations",
+    "summary": "Survey structure validation and automated scenario planning.",
+    "stack": [
+      "Python",
+      "JSON schema",
+      "Test planning"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Catch invalid questionnaire logic and cover reachable branches before live research.",
+    "approach": "A CLI models survey schema and validation rules, interprets conditional paths and generates coverage-oriented test plans.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Source chat describes prototype code, 30 passing tests and a scale exercise with a 150-question synthetic survey.",
+    "limitations": "Production survey-engine integration, actual client questionnaires and performance outside the synthetic fixture are not independently verified.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-survey-solver-workspace.svg",
+        "caption": "SurveyLogic | Questionnaire Validation & Test Planner — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-survey-solver-workflow.svg",
+        "caption": "SurveyLogic | Questionnaire Validation & Test Planner — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-blender-render-batch",
+    "title": "RenderBatch | Blender Product Rendering Automation",
+    "category": "Web & Immersive 3D",
+    "summary": "CSV-driven camera, texture and render style automation.",
+    "stack": [
+      "Blender Python",
+      "bpy",
+      "CSV"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Repeat consistent product renders across artwork variants while preserving scene setup.",
+    "approach": "Scripts cover scene preparation, viewport style capture, front/back artwork slot replacement, preset cameras and batch rendering.",
+    "role": "Web application / interactive UI engineering",
+    "evidence": "Python scripts, CSV validation and stubbed slot-matching checks were described.",
+    "limitations": "Real Blender runtime, materials, holographic effects, reference assets and final rendered output were not tested.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-blender-render-batch-workspace.svg",
+        "caption": "RenderBatch | Blender Product Rendering Automation — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-blender-render-batch-workflow.svg",
+        "caption": "RenderBatch | Blender Product Rendering Automation — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-retail-rewards-identity",
+    "title": "Retail Rewards | POS & Loyalty Naming Study",
+    "category": "Architecture & Audits",
+    "summary": "Neutral naming exploration for a retail POS and rewards app.",
+    "stack": [
+      "Brand strategy",
+      "Product naming",
+      "Retail UX"
+    ],
+    "stage": "Exploration",
+    "featured": false,
+    "challenge": "Define a memorable and neutral identity for merchant and customer-facing products.",
+    "approach": "The chat explored product-name constraints and app-store positioning; portfolio concept focuses on a generic retail POS/loyalty brand.",
+    "role": "Technical planning / architecture review",
+    "evidence": "Naming and positioning discussion was observed, not application source.",
+    "limitations": "No working POS, payment system or live retailer deployment was established; regulated-product promotion is outside this case.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-retail-rewards-identity-workspace.svg",
+        "caption": "Retail Rewards | POS & Loyalty Naming Study — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-retail-rewards-identity-workflow.svg",
+        "caption": "Retail Rewards | POS & Loyalty Naming Study — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-railcall-crm-workflow",
+    "title": "RailCall | CRM Module & Workflow Scaffold",
+    "category": "Automation & Integrations",
+    "summary": "CRM integration module with workflow scaffold and audit checklist.",
+    "stack": [
+      "Python",
+      "JSON",
+      "Pipedrive",
+      "Shell tests"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Prepare a reusable connector and workflow without assuming undocumented platform behavior.",
+    "approach": "Module manifest, Python handler, environment example, workflow draft and break-it checklist define integration logic and error checks.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Source files and a separately marked unverified workflow draft were described.",
+    "limitations": "Live RailCall market install, Pipedrive sandbox and dashboard workflow format remain unverified.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-railcall-crm-workflow-workspace.svg",
+        "caption": "RailCall | CRM Module & Workflow Scaffold — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-railcall-crm-workflow-workflow.svg",
+        "caption": "RailCall | CRM Module & Workflow Scaffold — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-crm-inventory-xero",
+    "title": "TradeDesk CRM | Sales, Inventory & Invoicing",
+    "category": "Enterprise & ERP",
+    "summary": "Sales and inventory CRM with accounting integration.",
+    "stack": [
+      "Django",
+      "React",
+      "PostgreSQL",
+      "Xero OAuth"
+    ],
+    "stage": "Implementation",
+    "featured": false,
+    "challenge": "Connect commercial operations and invoices to accounting while preserving stable synchronization.",
+    "approach": "The source implements Xero OAuth with signed state, protected credentials, integration page, sync log and idempotent invoice update design.",
+    "role": "Enterprise application design / backend engineering",
+    "evidence": "Chat reports clean backend migration, 28 regression and 5 OAuth-specific checks, and a clean frontend build.",
+    "limitations": "OAuth used fake credentials; real Xero network access, QuickBooks implementation and live accounting acceptance remain unverified.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-crm-inventory-xero-workspace.svg",
+        "caption": "TradeDesk CRM | Sales, Inventory & Invoicing — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-crm-inventory-xero-workflow.svg",
+        "caption": "TradeDesk CRM | Sales, Inventory & Invoicing — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-fb-page-scheduler",
+    "title": "PageScheduler | Multi-Page Social Publishing",
+    "category": "Automation & Integrations",
+    "summary": "Authenticated publishing scheduler for managed Facebook pages.",
+    "stack": [
+      "ASP.NET Core 8",
+      "React",
+      "PostgreSQL",
+      "Hangfire"
+    ],
+    "stage": "Implementation",
+    "featured": false,
+    "challenge": "Coordinate authorized pages, scheduled posts, media and publishing history.",
+    "approach": "Source architecture includes a .NET API, React dashboard, page management, scheduled publishing, import, media handling, logs and protected token storage.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Chat describes 28 xUnit tests and a TypeScript/production build.",
+    "limitations": "Real Meta account permission, approved publishing, live schedule delivery and production operation require independent verification.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-fb-page-scheduler-workspace.svg",
+        "caption": "PageScheduler | Multi-Page Social Publishing — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-fb-page-scheduler-workflow.svg",
+        "caption": "PageScheduler | Multi-Page Social Publishing — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-whatsapp-auction",
+    "title": "BidLine | WhatsApp Auction Backend",
+    "category": "Automation & Integrations",
+    "summary": "Real-time auction workflow and concurrency verification.",
+    "stack": [
+      "Node.js",
+      "Prisma",
+      "WhatsApp integration"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Keep concurrent bids and lot state consistent for a legitimate item auction.",
+    "approach": "Source chat describes concurrency-critical backend logic, database migration setup, frontend packaging and multiple verification suites.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Five verification suites reportedly passed; the codebase audit explicitly distinguished source correctness from live deployment.",
+    "limitations": "Actual Meta developer integration, database migration on real infrastructure, load testing and live auction lifecycle were not verified.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-whatsapp-auction-workspace.svg",
+        "caption": "BidLine | WhatsApp Auction Backend — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-whatsapp-auction-workflow.svg",
+        "caption": "BidLine | WhatsApp Auction Backend — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-appointment-workflow-audit",
+    "title": "AppointmentFlow | Medical Appointment Workflow Review",
+    "category": "Automation & Integrations",
+    "summary": "Appointment workflow reliability and document-delivery audit.",
+    "stack": [
+      "Python",
+      "Workflow queues",
+      "PDF reports",
+      "Database"
+    ],
+    "stage": "Technical review",
+    "featured": false,
+    "challenge": "Prevent duplicate appointment records and isolate document-generation failures in an authorized booking workflow.",
+    "approach": "Audit described correcting booking-state persistence and independent PDF/email handling after a confirmed appointment; focus is data integrity.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Chat reports nine findings and fixes, including duplicate-booking prevention.",
+    "limitations": "No claim of live appointment access, provider authorization or clinical service; real booking and operational acceptance are unverified.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-appointment-workflow-audit-workspace.svg",
+        "caption": "AppointmentFlow | Medical Appointment Workflow Review — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-appointment-workflow-audit-workflow.svg",
+        "caption": "AppointmentFlow | Medical Appointment Workflow Review — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-android-voice-campaign-review",
+    "title": "Voice Campaign | Android Communication Workflow",
+    "category": "Mobile & Cross-platform",
+    "summary": "Android communication dashboard and campaign-state audit.",
+    "stack": [
+      "Android",
+      "Kotlin",
+      "Jetpack Compose",
+      "TypeScript"
+    ],
+    "stage": "Technical review",
+    "featured": false,
+    "challenge": "Review navigation and completion tracking for lawful, authorized communications.",
+    "approach": "Source audit reviewed contact and campaign screens, navigation reachability, scheduling and terminal campaign-state handling.",
+    "role": "Mobile application engineering",
+    "evidence": "Chat describes Android screen wiring and code-review findings; source packaging was discussed.",
+    "limitations": "No live carrier integration, consent-management verification, telecom compliance or outreach effectiveness established; not a mass-calling service.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-android-voice-campaign-review-workspace.svg",
+        "caption": "Voice Campaign | Android Communication Workflow — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-android-voice-campaign-review-workflow.svg",
+        "caption": "Voice Campaign | Android Communication Workflow — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-social-management",
+    "title": "SocialOps | Multi-Platform Publishing System",
+    "category": "Automation & Integrations",
+    "summary": "Multi-platform publishing queue, retry and rate-limit error handling.",
+    "stack": [
+      "Node.js",
+      "BullMQ",
+      "Redis",
+      "Prisma",
+      "Docker"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Make authorized social content scheduling resilient to queue failures and platform limits.",
+    "approach": "Source audit traced Docker configuration, Prisma queries, Redis jobs, publishing workers and queue incompatibilities.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Development chat describes Redis regression testing and a queue identifier defect identified during audit.",
+    "limitations": "Docker runtime, Prisma engine availability and real platform publishing were not independently confirmed.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-social-management-workspace.svg",
+        "caption": "SocialOps | Multi-Platform Publishing System — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-social-management-workflow.svg",
+        "caption": "SocialOps | Multi-Platform Publishing System — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-medical-alignment-poc",
+    "title": "Align3D | DICOM & STL Registration Prototype",
+    "category": "AI & Computer Vision",
+    "summary": "Lightweight medical mesh registration proof of concept.",
+    "stack": [
+      "Python",
+      "Open3D",
+      "DICOM",
+      "STL",
+      "ICP"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Align a DICOM-derived surface and STL mesh with manual pose and ICP refinement.",
+    "approach": "Standalone Python pipeline uses DICOM series selection, initial alignment, point-to-plane ICP, fallback and before/after overlay outputs.",
+    "role": "Computer vision / document intelligence engineering",
+    "evidence": "Source chat describes 16 passing tests and a synthetic end-to-end pipeline; refined from an earlier distributed MVP.",
+    "limitations": "No real patient dataset, GPU-rendering proof, medical validation or clinical use; strictly a research prototype.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-medical-alignment-poc-workspace.svg",
+        "caption": "Align3D | DICOM & STL Registration Prototype — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-medical-alignment-poc-workflow.svg",
+        "caption": "Align3D | DICOM & STL Registration Prototype — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-hotel-extension",
+    "title": "HotelBridge | Hotel Operations Browser Integration",
+    "category": "Enterprise & ERP",
+    "summary": "Browser extension and local integration architecture for hotel operations.",
+    "stack": [
+      "Python",
+      "Chrome Extension",
+      "Local device services"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Bridge hotel management workflows with local authorized device interfaces.",
+    "approach": "Development chat describes a hotel-management extension scaffold and local service integration, including resolving a conflicting host port.",
+    "role": "Enterprise application design / backend engineering",
+    "evidence": "Source ZIP and iterative code fixes were reported.",
+    "limitations": "Actual hotel property system, hardware integration, deployment and device access were not verified.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-hotel-extension-workspace.svg",
+        "caption": "HotelBridge | Hotel Operations Browser Integration — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-hotel-extension-workflow.svg",
+        "caption": "HotelBridge | Hotel Operations Browser Integration — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-hearcheck-web",
+    "title": "HearCheck | Browser Hearing Screening App",
+    "category": "Mobile & Cross-platform",
+    "summary": "Browser-based hearing screening interface.",
+    "stack": [
+      "React",
+      "Web audio",
+      "Node.js"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Provide a responsive web app for hearing screening workflows without native iOS/Android delivery claims.",
+    "approach": "The actual hearing application was described as React web source with a local run setup, distinct from later promotional mockup prompts.",
+    "role": "Mobile application engineering",
+    "evidence": "Chat explicitly confirms the actual app is React web, not Swift/Kotlin native.",
+    "limitations": "Native binaries, audio calibration, clinical accuracy and hearing-device testing were not established; no mockup prompt work included.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-hearcheck-web-workspace.svg",
+        "caption": "HearCheck | Browser Hearing Screening App — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-hearcheck-web-workflow.svg",
+        "caption": "HearCheck | Browser Hearing Screening App — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-guiascan-fuel-ocr",
+    "title": "GuíaScan | Fuel Logistics OCR PWA",
+    "category": "AI & Computer Vision",
+    "summary": "Mobile-ready document capture and extraction for fuel logistics.",
+    "stack": [
+      "React",
+      "PWA",
+      "Gemini",
+      "Azure integration"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Capture logistics documents and convert them into structured operational records.",
+    "approach": "A responsive OCR component was extended into an installable PWA with camera capture, service-worker packaging and configurable integrations.",
+    "role": "Computer vision / document intelligence engineering",
+    "evidence": "PWA ZIP with HTML, JavaScript, JSON and documentation was described.",
+    "limitations": "Real credentials, mobile installation, official document accuracy, HTTPS hosting and production integration were not verified.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-guiascan-fuel-ocr-workspace.svg",
+        "caption": "GuíaScan | Fuel Logistics OCR PWA — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-guiascan-fuel-ocr-workflow.svg",
+        "caption": "GuíaScan | Fuel Logistics OCR PWA — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-youtube-sdk-roadmap",
+    "title": "PlayerKit | Android YouTube Module Architecture",
+    "category": "Mobile & Cross-platform",
+    "summary": "Reusable Android player module with event and test interfaces.",
+    "stack": [
+      "Kotlin",
+      "Android library",
+      "Gradle",
+      "JUnit"
+    ],
+    "stage": "Architecture",
+    "featured": false,
+    "challenge": "Package a configurable player component with clearly separated lifecycle and controls.",
+    "approach": "The chat contains module packaging and test examples for initialization, cue/load, playback, seek, state, quality and cleanup.",
+    "role": "Mobile application engineering",
+    "evidence": "Code examples, Gradle publication configuration and unit/instrumentation test plans were observed.",
+    "limitations": "Compilation, actual YouTube API playback, publication and device acceptance were not established.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-youtube-sdk-roadmap-workspace.svg",
+        "caption": "PlayerKit | Android YouTube Module Architecture — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-youtube-sdk-roadmap-workflow.svg",
+        "caption": "PlayerKit | Android YouTube Module Architecture — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-court-pdf-desktop",
+    "title": "CaseDesk | Court Document Processing Desktop",
+    "category": "Desktop & Security",
+    "summary": "Desktop batch processing and review for court case documents.",
+    "stack": [
+      "Python",
+      "PyQt6",
+      "PDF processing",
+      "Worker threads"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Organize case PDF files, process batches and give the operator clear progress and error reporting.",
+    "approach": "Source code excerpts describe input files, background processing worker, cancellation, logs and structured feedback/error context.",
+    "role": "Desktop software / document tooling",
+    "evidence": "Python/PyQt6 implementation snippets are documented in the chat.",
+    "limitations": "Executable build, real court-document processing and field-level extraction accuracy were not verified; no case data used in visuals.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-court-pdf-desktop-workspace.svg",
+        "caption": "CaseDesk | Court Document Processing Desktop — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-court-pdf-desktop-workflow.svg",
+        "caption": "CaseDesk | Court Document Processing Desktop — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-vehicle-turnover-ocr",
+    "title": "VehicleTurn | Desktop Turnover OCR System",
+    "category": "AI & Computer Vision",
+    "summary": "Vehicle turnover capture, validation, and audit workflows.",
+    "stack": [
+      "Python",
+      "OCR",
+      "SQLite",
+      "Desktop UI"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Extract vehicle turnover details from documents while preserving traceability.",
+    "approach": "Code delivery describes OCR preprocessing, incoming and outgoing vehicle workflows, vehicle registration validation, dashboard, filters and CSV/Excel export.",
+    "role": "Computer vision / document intelligence engineering",
+    "evidence": "Source file descriptions and setup/build instructions were observed.",
+    "limitations": "Real PDF recognition accuracy, compiled Windows package and production acceptance remain unverified.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-vehicle-turnover-ocr-workspace.svg",
+        "caption": "VehicleTurn | Desktop Turnover OCR System — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-vehicle-turnover-ocr-workflow.svg",
+        "caption": "VehicleTurn | Desktop Turnover OCR System — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-engagement-agent",
+    "title": "EngageFlow | AI Customer Engagement Architecture",
+    "category": "Automation & Integrations",
+    "summary": "AI engagement workflow with knowledge retrieval and approval.",
+    "stack": [
+      "Python",
+      "Supabase",
+      "PostgreSQL",
+      "pgvector",
+      "Make"
+    ],
+    "stage": "Architecture",
+    "featured": false,
+    "challenge": "Design a customer engagement and content workflow with review, input checks and auditability.",
+    "approach": "Technical plan describes knowledge-base schema, callback-driven approvals, scheduled publishing and input-validation components.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Architecture diagrams, SQL schema and Python validation examples were observed.",
+    "limitations": "Production agent, online customers, external integrations and security acceptance are unverified.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-engagement-agent-workspace.svg",
+        "caption": "EngageFlow | AI Customer Engagement Architecture — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-engagement-agent-workflow.svg",
+        "caption": "EngageFlow | AI Customer Engagement Architecture — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-voip-architecture",
+    "title": "SIP Connect | VoIP Readiness & Integration Study",
+    "category": "Architecture & Audits",
+    "summary": "Business SIP connectivity feasibility and acceptance plan.",
+    "stack": [
+      "SIP",
+      "Zoiper",
+      "VoIP",
+      "Provider verification"
+    ],
+    "stage": "Architecture",
+    "featured": false,
+    "challenge": "Assess stable provider connectivity and verify a legitimate business calling setup.",
+    "approach": "Chat provides a provider-readiness and call-testing plan and distinguishes configuration guidance from actual telecom service access.",
+    "role": "Technical planning / architecture review",
+    "evidence": "Implementation guidance was observed; the source explicitly states no live SIP account or credentials were delivered.",
+    "limitations": "No operational trunk, live caller identity, outbound call tests or provider acceptance; not a telecom service or caller-ID manipulation tool.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-voip-architecture-workspace.svg",
+        "caption": "SIP Connect | VoIP Readiness & Integration Study — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-voip-architecture-workflow.svg",
+        "caption": "SIP Connect | VoIP Readiness & Integration Study — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-student-observation-workflow",
+    "title": "Classroom Notes | Student Observation Workflow",
+    "category": "Enterprise & ERP",
+    "summary": "Full-stack observation table and teacher workflow.",
+    "stack": [
+      "NestJS",
+      "React",
+      "GraphQL",
+      "MySQL",
+      "Prisma"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Organize authorized educational observations in a secure, scalable table.",
+    "approach": "The source describes GraphQL filters and mutations, NestJS backend, MySQL/Prisma and Vite frontend with a paginated table design.",
+    "role": "Enterprise application design / backend engineering",
+    "evidence": "Development and troubleshooting guide plus GraphQL/schema examples were observed.",
+    "limitations": "No real student data, production school deployment or privacy/security acceptance; physical app testing is unverified.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-student-observation-workflow-workspace.svg",
+        "caption": "Classroom Notes | Student Observation Workflow — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-student-observation-workflow-workflow.svg",
+        "caption": "Classroom Notes | Student Observation Workflow — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-dxf-aluminum-profile",
+    "title": "ProfileCheck | Automated DXF Aluminum Profile Analysis",
+    "category": "Architecture & Audits",
+    "summary": "DXF contour parser and geometric profile validation.",
+    "stack": [
+      "Python",
+      "ezdxf",
+      "Shapely",
+      "NumPy",
+      "pytest"
+    ],
+    "stage": "Technical review",
+    "featured": false,
+    "challenge": "Recover accurate closed contours from varied CAD entities for downstream profile analysis.",
+    "approach": "The code review amended an earlier parser, adding comprehensive entity support, nested block handling, endpoint snapping, polygonization and validation examples.",
+    "role": "Technical planning / architecture review",
+    "evidence": "Corrected Python parser and synthetic geometry test scripts are described in the source chat.",
+    "limitations": "Real manufacturing drawings, tolerance acceptance and validated engineering dimensions were not independently verified.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-dxf-aluminum-profile-workspace.svg",
+        "caption": "ProfileCheck | Automated DXF Aluminum Profile Analysis — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-dxf-aluminum-profile-workflow.svg",
+        "caption": "ProfileCheck | Automated DXF Aluminum Profile Analysis — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-transactional-email-platform",
+    "title": "MailFlow | Transactional Email Platform Architecture",
+    "category": "Automation & Integrations",
+    "summary": "Transactional email workflow, templating and audit design.",
+    "stack": [
+      "Go",
+      "HTML templates",
+      "Backend services"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Provide structured, permission-based application email processing and review.",
+    "approach": "Source code examples cover a Go template engine, variable processing, rendering and application message templates.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Go template implementation and advanced template-processing examples were observed.",
+    "limitations": "Live mail-provider delivery, recipient consent, unsubscribe handling, security review and production acceptance are unverified; no outreach claims.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-transactional-email-platform-workspace.svg",
+        "caption": "MailFlow | Transactional Email Platform Architecture — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-transactional-email-platform-workflow.svg",
+        "caption": "MailFlow | Transactional Email Platform Architecture — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-pyqt-inventory-desktop",
+    "title": "StockDesk | PyQt6 Inventory Management Tool",
+    "category": "Desktop & Security",
+    "summary": "Desktop inventory dashboard and native compatibility repair.",
+    "stack": [
+      "Python",
+      "PyQt6",
+      "SQLite",
+      "Qt Charts"
+    ],
+    "stage": "Technical review",
+    "featured": false,
+    "challenge": "Present stock, category and activity information in a local desktop management tool.",
+    "approach": "Source chat includes dashboard stats/cards, charts, activity table and a PyQt6 rendering API fix.",
+    "role": "Desktop software / document tooling",
+    "evidence": "Concrete QPainter render-hint correction and UI code were observed.",
+    "limitations": "Full build, database integrity, live stock management and Windows runtime acceptance were not independently confirmed.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-pyqt-inventory-desktop-workspace.svg",
+        "caption": "StockDesk | PyQt6 Inventory Management Tool — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-pyqt-inventory-desktop-workflow.svg",
+        "caption": "StockDesk | PyQt6 Inventory Management Tool — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-email-db-automation",
+    "title": "InboxBridge | Email-to-Database Template Automation",
+    "category": "Automation & Integrations",
+    "summary": "Local Windows service architecture for extracting structured email requests.",
+    "stack": [
+      ".NET",
+      "C#",
+      "Outlook/Microsoft Graph",
+      "Template matching"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Match authorized Outlook inbox messages to predefined templates and route parsed fields to an external system.",
+    "approach": "A .NET service structure separates monitoring, matching, extraction, database and configuration models; polling and mailbox configuration examples were provided.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Code excerpts and project structure for monitor, template and data services were observed.",
+    "limitations": "Live Microsoft 365 authentication, private inbox data, database write acceptance and Windows service operation are unverified.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-email-db-automation-workspace.svg",
+        "caption": "InboxBridge | Email-to-Database Template Automation — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-email-db-automation-workflow.svg",
+        "caption": "InboxBridge | Email-to-Database Template Automation — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-micro-influencer-marketplace",
+    "title": "CreatorMarket | Micro-Influencer Marketplace",
+    "category": "Web & Immersive 3D",
+    "summary": "Marketplace interface and full-stack setup for creators and campaigns.",
+    "stack": [
+      "Responsive web",
+      "Tailwind CSS",
+      "PostgreSQL",
+      "Node.js"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Connect campaign and creator workflows in a responsive product experience.",
+    "approach": "Source chat describes implemented design-system components, database setup and a step-by-step test guide.",
+    "role": "Web application / interactive UI engineering",
+    "evidence": "Working-code and setup guidance were described; no verified live environment was supplied.",
+    "limitations": "Marketplace payments, real users, database integration and end-to-end client acceptance were not independently verified.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-micro-influencer-marketplace-workspace.svg",
+        "caption": "CreatorMarket | Micro-Influencer Marketplace — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-micro-influencer-marketplace-workflow.svg",
+        "caption": "CreatorMarket | Micro-Influencer Marketplace — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-commercial-property-planning",
+    "title": "PropertyDesk | Commercial Property Management Study",
+    "category": "Architecture & Audits",
+    "summary": "Design study for tenant, lease, maintenance and accounting workflows.",
+    "stack": [
+      "Property management",
+      "Lease tracking",
+      "Accounting design"
+    ],
+    "stage": "Architecture",
+    "featured": false,
+    "challenge": "Evaluate the practical software scope for commercial property operations.",
+    "approach": "The reviewed conversation provides a build-versus-buy assessment for tenant records, lease renewals, maintenance scheduling and basic accounting.",
+    "role": "Technical planning / architecture review",
+    "evidence": "Requirements analysis and implementation recommendations were observed; no source application was demonstrated.",
+    "limitations": "No custom property management software, financial ledger, integration or implementation was completed in the reviewed evidence.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-commercial-property-planning-workspace.svg",
+        "caption": "PropertyDesk | Commercial Property Management Study — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-commercial-property-planning-workflow.svg",
+        "caption": "PropertyDesk | Commercial Property Management Study — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-ebay-excel-sync",
+    "title": "ListingSync | eBay Excel Data Integration",
+    "category": "Automation & Integrations",
+    "summary": "Spreadsheet-based eBay item data retrieval and revision export.",
+    "stack": [
+      "Python",
+      "xlwings",
+      "Excel",
+      "Trading API",
+      "CSV"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Read authorized item identifiers and organize listing data in Excel for draft bulk revisions.",
+    "approach": "Python integration code and workbook setup describe retrieval of title, description and sold quantity and CSV export for review.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Source Python integration example and Excel/xlwings setup guide were observed.",
+    "limitations": "Real eBay API authorization, workbook macros, actual listings and revise upload were not tested; no listing modifications executed.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-ebay-excel-sync-workspace.svg",
+        "caption": "ListingSync | eBay Excel Data Integration — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-ebay-excel-sync-workflow.svg",
+        "caption": "ListingSync | eBay Excel Data Integration — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-retail-commerce-ai",
+    "title": "Retail Commerce | E-Commerce & AI Inventory Study",
+    "category": "Web & Immersive 3D",
+    "summary": "Retail storefront design with inventory analytics integration.",
+    "stack": [
+      "JavaScript",
+      "Firebase",
+      "Firestore",
+      "Gemini"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Organize catalog and inventory information and evaluate AI-assisted sales analysis.",
+    "approach": "Source code describes Firestore product retrieval, a cloud-function AI analysis service and frontend recommendation display.",
+    "role": "Web application / interactive UI engineering",
+    "evidence": "JavaScript cloud-function and frontend integration examples were observed.",
+    "limitations": "Live deployment, client data, payment flows and regulated-product retail compliance unverified; visuals are generic inventory administration, not product promotion.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-retail-commerce-ai-workspace.svg",
+        "caption": "Retail Commerce | E-Commerce & AI Inventory Study — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-retail-commerce-ai-workflow.svg",
+        "caption": "Retail Commerce | E-Commerce & AI Inventory Study — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-mining-truck-dispatch",
+    "title": "DispatchBoard | Truck Loading & Mining Logistics Study",
+    "category": "Architecture & Audits",
+    "summary": "Truck loading and dispatch workflow design for a mining site.",
+    "stack": [
+      "Airtable",
+      "Google Sheets",
+      "Operations automation"
+    ],
+    "stage": "Architecture",
+    "featured": false,
+    "challenge": "Replace manual truck tickets, customer-order tracking and daily loading logs with a simple operating workflow.",
+    "approach": "Technical assessment recommends structured on-site entry, database tables, dispatch automation, offline/connectivity fallback and photo capture considerations.",
+    "role": "Technical planning / architecture review",
+    "evidence": "Scope and architecture recommendations were observed in the reviewed chat; no implemented application or deployment shown.",
+    "limitations": "Actual site connectivity, weighing systems, ticket accuracy, operator adoption and production acceptance remain unverified.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-mining-truck-dispatch-workspace.svg",
+        "caption": "DispatchBoard | Truck Loading & Mining Logistics Study — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-mining-truck-dispatch-workflow.svg",
+        "caption": "DispatchBoard | Truck Loading & Mining Logistics Study — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-n8n-document-routing",
+    "title": "DocRouter | n8n Email & Drive Workflow",
+    "category": "Automation & Integrations",
+    "summary": "Document validation and manual review routing workflow.",
+    "stack": [
+      "n8n",
+      "Gmail",
+      "Google Drive",
+      "JavaScript",
+      "JSON"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Organize incoming documents and route exceptions to designated human review.",
+    "approach": "Source includes structured n8n workflow JSON with document checks, risk-review routing and notification templates, not autonomous financial decision-making.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Workflow nodes and notification/routing examples were observed.",
+    "limitations": "Real Gmail/Drive credentials, engine execution, document accuracy, compliance approval and any risk decisions are unverified; no autonomous determinations claimed.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-n8n-document-routing-workspace.svg",
+        "caption": "DocRouter | n8n Email & Drive Workflow — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-n8n-document-routing-workflow.svg",
+        "caption": "DocRouter | n8n Email & Drive Workflow — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-trading-order-adapter",
+    "title": "OrderBridge | C# Trading API Adapter Study",
+    "category": "Architecture & Audits",
+    "summary": "Modular order-adapter scaffold pending official API specification.",
+    "stack": [
+      "C#",
+      "REST",
+      "Field mapping",
+      "Logging"
+    ],
+    "stage": "Architecture",
+    "featured": false,
+    "challenge": "Design a configurable order integration without pretending an undocumented API is production-ready.",
+    "approach": "The source explicitly lacked official Tradu order API documentation; it proposed a modular C# REST integration and logging foundation to adapt to the real contract.",
+    "role": "Technical planning / architecture review",
+    "evidence": "Generic C# adapter design was described; official trading endpoint evidence absent.",
+    "limitations": "No valid API contract, authentication, broker order submission, successful order log or live trading verification; no actual orders placed.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-trading-order-adapter-workspace.svg",
+        "caption": "OrderBridge | C# Trading API Adapter Study — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-trading-order-adapter-workflow.svg",
+        "caption": "OrderBridge | C# Trading API Adapter Study — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-fullscreen-overlay",
+    "title": "FocusOverlay | Fullscreen Desktop Overlay Prototype",
+    "category": "Desktop & Security",
+    "summary": "Desktop overlay rendering and focus-preserving UI design.",
+    "stack": [
+      "C++",
+      "DirectX",
+      "DirectWrite",
+      "Python controller"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Show authorized overlay information without disrupting the foreground workflow.",
+    "approach": "Code examples describe image and text rendering, opacity, progress elements, hotkey configuration and a controller API.",
+    "role": "Desktop software / document tooling",
+    "evidence": "C++ rendering and Python controller implementation examples were observed.",
+    "limitations": "Actual fullscreen focus behavior, frame rate, accessibility and Windows executable tests were not independently verified; no game-cheat or hidden monitoring use claimed.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-fullscreen-overlay-workspace.svg",
+        "caption": "FocusOverlay | Fullscreen Desktop Overlay Prototype — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-fullscreen-overlay-workflow.svg",
+        "caption": "FocusOverlay | Fullscreen Desktop Overlay Prototype — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-offline-course-assistant",
+    "title": "StudyVault | Offline Technical Notes Assistant",
+    "category": "AI & Computer Vision",
+    "summary": "Offline technical documentation ingestion and question-answering design.",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "Local retrieval",
+      "Local LLM"
+    ],
+    "stage": "Architecture",
+    "featured": false,
+    "challenge": "Index structured course notes on a laptop while keeping queries and content local.",
+    "approach": "The chat outlines a local web UI/CLI, document ingestion, context retention, retrieval and query-processing architecture.",
+    "role": "Computer vision / document intelligence engineering",
+    "evidence": "Architecture diagrams and implementation guidance were observed.",
+    "limitations": "No ingestion of actual 1,600 pages, model benchmark, source-backed accuracy evaluation or offline runtime acceptance established.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-offline-course-assistant-workspace.svg",
+        "caption": "StudyVault | Offline Technical Notes Assistant — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-offline-course-assistant-workflow.svg",
+        "caption": "StudyVault | Offline Technical Notes Assistant — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-whatsapp-ocr-setup",
+    "title": "MessageScan | WhatsApp OCR Deployment Guide",
+    "category": "Automation & Integrations",
+    "summary": "Deployment and setup guide for an OCR messaging workflow.",
+    "stack": [
+      "Windows",
+      "Twilio",
+      "OCR",
+      "Google Sheets"
+    ],
+    "stage": "Technical review",
+    "featured": false,
+    "challenge": "Prepare a local authorized messaging intake and spreadsheet-export workflow.",
+    "approach": "The observed interactive guide covers prerequisites, Twilio WhatsApp setup, Google Sheets configuration, local testing and troubleshooting.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Interactive setup artifact version 3 was observed; actual source run was not demonstrated.",
+    "limitations": "No live WhatsApp credentials, OCR accuracy, spreadsheet connection or completed deployment verified.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-whatsapp-ocr-setup-workspace.svg",
+        "caption": "MessageScan | WhatsApp OCR Deployment Guide — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-whatsapp-ocr-setup-workflow.svg",
+        "caption": "MessageScan | WhatsApp OCR Deployment Guide — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-match-stream-audit",
+    "title": "StreamCapture | Match Recording Codebase Audit",
+    "category": "Architecture & Audits",
+    "summary": "Technical review of a stream-monitoring and recording codebase.",
+    "stack": [
+      "Android emulator",
+      "OCR",
+      "Screen capture",
+      "Cloud storage"
+    ],
+    "stage": "Technical review",
+    "featured": false,
+    "challenge": "Identify missing or incomplete components in an authorized recording workflow.",
+    "approach": "Reviewed architecture included bot engine, API, database and Docker configuration; missing monitoring, upload and background worker components were documented.",
+    "role": "Technical planning / architecture review",
+    "evidence": "Source chat explicitly characterized the implementation as incomplete and reported critical missing scripts.",
+    "limitations": "No authorized stream recording, live capture, uploader or production readiness proven; no instructions to circumvent protected content.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-match-stream-audit-workspace.svg",
+        "caption": "StreamCapture | Match Recording Codebase Audit — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-match-stream-audit-workflow.svg",
+        "caption": "StreamCapture | Match Recording Codebase Audit — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-pdf-epub-converter",
+    "title": "BookConvert | PDF-to-EPUB Converter",
+    "category": "Desktop & Security",
+    "summary": "Text-heavy PDF conversion to structured EPUB.",
+    "stack": [
+      "Python",
+      "PyMuPDF",
+      "EbookLib"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Preserve document hierarchy and generate a readable e-book with a table of contents.",
+    "approach": "The source describes Python code for text extraction, style/heading preservation, EPUB generation and command-line use.",
+    "role": "Desktop software / document tooling",
+    "evidence": "Converter code example and required dependencies were observed.",
+    "limitations": "Complex layout, copyright-cleared real book files, EPUB conformance and real-device rendering were not independently tested.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-pdf-epub-converter-workspace.svg",
+        "caption": "BookConvert | PDF-to-EPUB Converter — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-pdf-epub-converter-workflow.svg",
+        "caption": "BookConvert | PDF-to-EPUB Converter — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-pdf-checkbox-extension",
+    "title": "PDF FormKit | Multi-Value Checkbox Extension",
+    "category": "Desktop & Security",
+    "summary": "Extend PDF form handling for multi-value checkbox states.",
+    "stack": [
+      "TypeScript",
+      "JavaScript",
+      "pdf-lib",
+      "PDF forms"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Model and preserve multi-value checkbox form states beyond binary on/off.",
+    "approach": "TypeScript design extends PDF document/form helpers for field creation, load/save, value management and flattening.",
+    "role": "Desktop software / document tooling",
+    "evidence": "ExtendedPDFDocument, ExtendedPDFForm and utility examples were observed.",
+    "limitations": "Compatibility with real Adobe Acrobat files, PDF readers, flattening fidelity and package release remain unverified.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-pdf-checkbox-extension-workspace.svg",
+        "caption": "PDF FormKit | Multi-Value Checkbox Extension — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-pdf-checkbox-extension-workflow.svg",
+        "caption": "PDF FormKit | Multi-Value Checkbox Extension — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-twilio-webhook",
+    "title": "WebhookDesk | Twilio SMS Integration Setup",
+    "category": "Automation & Integrations",
+    "summary": "Webhook configuration and local SMS integration readiness.",
+    "stack": [
+      "FastAPI",
+      "Twilio",
+      "HTTPS webhooks"
+    ],
+    "stage": "Technical review",
+    "featured": false,
+    "challenge": "Configure an authorized message receiver and expose the local development service for testing.",
+    "approach": "User described setting up FastAPI scripts; the conversation provides HTTPS endpoint configuration and sample webhook test guidance.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Local setup guidance and request-testing examples were observed.",
+    "limitations": "No real number, message delivery, webhook security review or production service verification was established.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-twilio-webhook-workspace.svg",
+        "caption": "WebhookDesk | Twilio SMS Integration Setup — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-twilio-webhook-workflow.svg",
+        "caption": "WebhookDesk | Twilio SMS Integration Setup — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-customer-messaging-study",
+    "title": "Customer Notify | Excel Contact Messaging Prototype",
+    "category": "Automation & Integrations",
+    "summary": "Spreadsheet-driven customer notification workflow.",
+    "stack": [
+      "Python",
+      "Pandas",
+      "Excel",
+      "WhatsApp workflow"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Prepare reviewed one-time customer notifications using structured contact input.",
+    "approach": "Source describes Excel parsing, message templates and error handling; case presents only high-level authorized customer-notification scope.",
+    "role": "Backend integration / workflow engineering",
+    "evidence": "Python implementation examples and setup instructions were observed.",
+    "limitations": "Opt-in consent, platform terms, anti-abuse controls, actual delivery and production acceptance not verified; no bulk outreach or contact data published.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-customer-messaging-study-workspace.svg",
+        "caption": "Customer Notify | Excel Contact Messaging Prototype — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-customer-messaging-study-workflow.svg",
+        "caption": "Customer Notify | Excel Contact Messaging Prototype — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-metal-assembly-comparison",
+    "title": "MetalInspect | Assembly Photo Difference Detector",
+    "category": "AI & Computer Vision",
+    "summary": "Computer-vision comparison and defect-detection robustness review.",
+    "stack": [
+      "Python",
+      "OpenCV",
+      "SIFT",
+      "SSIM"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Compare industrial assembly photographs under variable capture conditions while exposing viewpoint and lighting limitations.",
+    "approach": "Source audit investigated image registration, EXIF orientation, homography, residual jitter and lighting normalization against synthetic and supplied generic pairs.",
+    "role": "Computer vision / document intelligence engineering",
+    "evidence": "Observed adversarial stress-test findings and implementation gaps, not a final industrial acceptance certificate.",
+    "limitations": "Real labeled defects, large 3D viewpoint changes, false-positive thresholds and shop-floor inspection acceptance remain unverified.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-metal-assembly-comparison-workspace.svg",
+        "caption": "MetalInspect | Assembly Photo Difference Detector — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-metal-assembly-comparison-workflow.svg",
+        "caption": "MetalInspect | Assembly Photo Difference Detector — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-electrical-symbol-detector",
+    "title": "CircuitMark | Electrical Symbol Detection in PDF Drawings",
+    "category": "AI & Computer Vision",
+    "summary": "Vector-based symbol detection and benchmark-driven refinement.",
+    "stack": [
+      "Python",
+      "PDF vector geometry",
+      "Computer vision"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Identify electrical symbols in technical PDFs without confusing thin wires and text regions.",
+    "approach": "Source code iterated on vector path masking and calibrated results against hand-marked examples; documented precision/recall trade-offs.",
+    "role": "Computer vision / document intelligence engineering",
+    "evidence": "Source chat reports three PDF evaluations and recovery of seven additional marked symbols with additional false positives.",
+    "limitations": "Residual missed symbols, larger drawing sets and production accuracy are unresolved; no guaranteed recognition percentages claimed.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-electrical-symbol-detector-workspace.svg",
+        "caption": "CircuitMark | Electrical Symbol Detection in PDF Drawings — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-electrical-symbol-detector-workflow.svg",
+        "caption": "CircuitMark | Electrical Symbol Detection in PDF Drawings — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-gemini-kotlin-ocr",
+    "title": "LayoutOCR | Android Kotlin Document OCR",
+    "category": "AI & Computer Vision",
+    "summary": "Android OCR architecture for structured document layout extraction.",
+    "stack": [
+      "Kotlin",
+      "Android",
+      "Gemini 2.5 Flash",
+      "OCR database"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Preserve document structure across paragraphs, tables and complex layouts using a mobile OCR workflow.",
+    "approach": "The source describes a structured Android project with activity, view model, repository, Gemini API service and local database, plus orchestration documentation.",
+    "role": "Computer vision / document intelligence engineering",
+    "evidence": "Codebase structure and development guide were documented.",
+    "limitations": "APK compilation, real Gemini credentials, layout fidelity and physical Android testing are unverified; no prompt content included.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-gemini-kotlin-ocr-workspace.svg",
+        "caption": "LayoutOCR | Android Kotlin Document OCR — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-gemini-kotlin-ocr-workflow.svg",
+        "caption": "LayoutOCR | Android Kotlin Document OCR — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-serpentine-fea-study",
+    "title": "Serpentine FEA | Nonlinear Interconnect Modeling",
+    "category": "Architecture & Audits",
+    "summary": "Nonlinear finite-element preparation and geometry sweep workflow.",
+    "stack": [
+      "Python",
+      "ezdxf",
+      "NumPy",
+      "SciPy",
+      "Shapely",
+      "COMSOL scripts"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Analyze serpentine interconnect geometry and load-response across strain and orientation settings.",
+    "approach": "Source package describes DXF parsing, material models, shell and 3D script generation, surrogate postprocessing and optional COMSOL execution.",
+    "role": "Technical planning / architecture review",
+    "evidence": "Run guide documents a synthetic geometry mode, simulation scripts and an expected regression suite.",
+    "limitations": "Actual COMSOL solver execution, real design loading, validated material properties and engineering acceptance are not independently established.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-serpentine-fea-study-workspace.svg",
+        "caption": "Serpentine FEA | Nonlinear Interconnect Modeling — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-serpentine-fea-study-workflow.svg",
+        "caption": "Serpentine FEA | Nonlinear Interconnect Modeling — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-deepseek-ocr-mobile",
+    "title": "DeepSeek OCR | Mobile & Browser Quantization Study",
+    "category": "AI & Computer Vision",
+    "summary": "Low-bit OCR deployment pipeline design for local devices.",
+    "stack": [
+      "DeepSeek OCR",
+      "GGUF",
+      "llama.cpp",
+      "WebAssembly",
+      "Python"
+    ],
+    "stage": "Architecture",
+    "featured": false,
+    "challenge": "Evaluate compact OCR model packaging and deployment constraints for mobile/browser targets.",
+    "approach": "The source includes automation and Q2_K_S quantization deployment guidance plus a proposed browser WASM architecture.",
+    "role": "Computer vision / document intelligence engineering",
+    "evidence": "Quantization scripts and web wrapper architecture were documented.",
+    "limitations": "No actual quantized model file, verified on-device inference, RAM footprint, speed or OCR accuracy measured in the reviewed evidence.",
+    "sourceYear": 2026,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-deepseek-ocr-mobile-workspace.svg",
+        "caption": "DeepSeek OCR | Mobile & Browser Quantization Study — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-deepseek-ocr-mobile-workflow.svg",
+        "caption": "DeepSeek OCR | Mobile & Browser Quantization Study — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-paddleocr-vl-mobile",
+    "title": "PaddleOCR-VL | Low-Bit Mobile Deployment Study",
+    "category": "AI & Computer Vision",
+    "summary": "Model conversion and cross-platform mobile packaging workflow.",
+    "stack": [
+      "PaddleOCR-VL",
+      "ONNX",
+      "Mobile",
+      "Android",
+      "Swift"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Explore reduced-precision OCR model packaging for Android and iOS.",
+    "approach": "Source code describes ONNX model conversion/package creation, Android/iOS integration guides, configuration and sample app scaffolds.",
+    "role": "Computer vision / document intelligence engineering",
+    "evidence": "Packaging scripts and mobile integration documentation were observed.",
+    "limitations": "Actual low-bit ONNX model artifacts, conversion integrity, memory/speed claims, OCR accuracy and real device execution remain unverified.",
+    "sourceYear": 2025,
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-paddleocr-vl-mobile-workspace.svg",
+        "caption": "PaddleOCR-VL | Low-Bit Mobile Deployment Study — illustrative project-specific workspace, synthetic data; not a verified screenshot",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-paddleocr-vl-mobile-workflow.svg",
+        "caption": "PaddleOCR-VL | Low-Bit Mobile Deployment Study — conceptual technical workflow and documented delivery boundaries",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
     "id": "weaving-erp-google-sheets-sync",
     "title": "Weaving ERP & Google Sheets Sync",
     "category": "Enterprise & ERP",
