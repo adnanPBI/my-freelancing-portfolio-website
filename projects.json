@@ -3591,6 +3591,254 @@
     ]
   },
   {
+    "id": "claude-opera-job-swap-platform",
+    "title": "Job Swap Platform | Public-Service Mobility",
+    "category": "Enterprise & ERP",
+    "summary": "A location-aware job-swap platform for teachers, nurses and police.",
+    "stack": [
+      "NestJS",
+      "PostgreSQL",
+      "PostGIS",
+      "OTP authentication"
+    ],
+    "stage": "In progress",
+    "featured": false,
+    "challenge": "Enable employees to discover compatible workplace exchanges with structured, approved profiles.",
+    "approach": "Project history describes NestJS/PostGIS schema, OTP login, worker profiles, workplace directory, admin review and search. Matching is a separate subsequent module.",
+    "role": "Backend and workflow implementation",
+    "evidence": "Two implementation chunks and local PostGIS checks were described in the source conversation.",
+    "limitations": "Matching engine, concurrency, Docker/Windows acceptance and live deployment are not verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-opera-job-swap-platform-ui.svg",
+        "caption": "Swap directory — illustrative GUI concept using fictional data; not a verified app screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-job-swap-platform-workflow.svg",
+        "caption": "Swap directory — illustrative technical workflow; no production execution implied.",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-opera-managed-it-support-website",
+    "title": "Managed IT Support Website",
+    "category": "Web & Immersive 3D",
+    "summary": "A responsive bilingual service-business website with a clear support and consultation journey.",
+    "stack": [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Responsive UI"
+    ],
+    "stage": "Prototype",
+    "featured": false,
+    "challenge": "Present managed IT offerings clearly and make help easy to find on desktop and mobile.",
+    "approach": "The source chat describes a bilingual React/Vite/Tailwind hybrid with desktop visuals and responsive layout; prioritize service discovery, trust and booking.",
+    "role": "Front-end and UI design",
+    "evidence": "Hybrid source ZIP and desktop visuals were described; 1440/390 layout checks were reported in the conversation.",
+    "limitations": "No live hosting, real booking endpoint, client photography or final Figma acceptance verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-opera-managed-it-support-website-ui.svg",
+        "caption": "Your IT team — illustrative GUI concept using fictional data; not a verified app screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-managed-it-support-website-workflow.svg",
+        "caption": "Your IT team — illustrative technical workflow; no production execution implied.",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-opera-water-tank-pump-simulation",
+    "title": "Water Tank & Pump Control Simulation",
+    "category": "Architecture & Audits",
+    "summary": "C-based water-level and pump-control simulation study.",
+    "stack": [
+      "C",
+      "State machines",
+      "Control simulation",
+      "Test scenarios"
+    ],
+    "stage": "Exploration",
+    "featured": false,
+    "challenge": "Model pump transitions and water-level thresholds safely before any physical integration.",
+    "approach": "Illustrate a simulated tank with low/high thresholds, pump state, inflow and outflow; use a deterministic cycle and explicit fault scenarios.",
+    "role": "Control-system simulation study",
+    "evidence": "A dated Claude chat identifies C water tank/pump simulation as the topic.",
+    "limitations": "Implementation, compilation, test results and real hardware behavior were not verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-opera-water-tank-pump-simulation-ui.svg",
+        "caption": "Tank simulator — illustrative GUI concept using fictional data; not a verified app screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-water-tank-pump-simulation-workflow.svg",
+        "caption": "Tank simulator — illustrative technical workflow; no production execution implied.",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-opera-native-android-iptv-player",
+    "title": "Native Android IPTV Player | Live TV & VOD",
+    "category": "Mobile & Cross-platform",
+    "summary": "Native Android IPTV playback study with live-channel and on-demand navigation.",
+    "stack": [
+      "Android",
+      "Video playback",
+      "Live TV",
+      "VOD"
+    ],
+    "stage": "Exploration",
+    "featured": false,
+    "challenge": "Organize authorized live and on-demand media in a native Android viewing experience.",
+    "approach": "Illustrative design separates live-channel browse, program playback and VOD discovery. Unlike the existing TV catalog and Flutter publishing cases, this study concerns native Android IPTV playback.",
+    "role": "Native mobile playback concept",
+    "evidence": "A dated source conversation identifies native Android IPTV with live TV and VOD.",
+    "limitations": "Native code, content licensing, actual stream playback, device and production tests are not verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-opera-native-android-iptv-player-ui.svg",
+        "caption": "Live & on demand — illustrative GUI concept using fictional data; not a verified app screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-native-android-iptv-player-workflow.svg",
+        "caption": "Live & on demand — illustrative technical workflow; no production execution implied.",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-opera-windows-digital-signage-player",
+    "title": "Windows Digital Signage Player",
+    "category": "Desktop & Security",
+    "summary": "Windows video-advertisement playback and venue pilot planning.",
+    "stack": [
+      "Windows",
+      "Media playback",
+      "Scheduling",
+      "Operations design"
+    ],
+    "stage": "Architecture",
+    "featured": false,
+    "challenge": "Design reliable scheduled playback and a simple operational view for display venues.",
+    "approach": "A venue pilot plan was visible in the source history. Illustrative workflow covers local playlist, timed slots, playback status and fault review.",
+    "role": "Desktop solution and pilot planning",
+    "evidence": "The source conversation contains a signage pilot-plan artifact for initial venues.",
+    "limitations": "Executable player, kiosk behavior, venue rollout and playback stability are not independently verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-opera-windows-digital-signage-player-ui.svg",
+        "caption": "Signage control — illustrative GUI concept using fictional data; not a verified app screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-windows-digital-signage-player-workflow.svg",
+        "caption": "Signage control — illustrative technical workflow; no production execution implied.",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-opera-linkedin-post-drafting",
+    "title": "LinkedIn Post Drafting Integration",
+    "category": "Automation & Integrations",
+    "summary": "A human-reviewed post-drafting integration concept.",
+    "stack": [
+      "LinkedIn",
+      "Draft workflow",
+      "Human review",
+      "Integration design"
+    ],
+    "stage": "Exploration",
+    "featured": false,
+    "challenge": "Streamline preparation of professional posts while keeping the account owner in control.",
+    "approach": "Illustrate idea capture, draft revision and explicit owner review. Publishing is outside this evidence-limited study.",
+    "role": "Workflow integration study",
+    "evidence": "A dated Claude conversation identifies LinkedIn post drafting integration.",
+    "limitations": "No live LinkedIn API calls, credentials, posting automation or code execution are verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-opera-linkedin-post-drafting-ui.svg",
+        "caption": "Draft workspace — illustrative GUI concept using fictional data; not a verified app screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-linkedin-post-drafting-workflow.svg",
+        "caption": "Draft workspace — illustrative technical workflow; no production execution implied.",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-opera-ios-appsflyer-google-ads",
+    "title": "iOS Campaign Setup | AppsFlyer & Google Ads",
+    "category": "Automation & Integrations",
+    "summary": "iOS app campaign measurement and attribution setup study.",
+    "stack": [
+      "iOS",
+      "AppsFlyer",
+      "Google Ads",
+      "Attribution design"
+    ],
+    "stage": "Exploration",
+    "featured": false,
+    "challenge": "Define an acquisition-measurement workflow with privacy-aware, consent-respecting event mapping.",
+    "approach": "Illustrate SDK/event mapping, campaign linkage and validation checklist without using real ad-account data or making campaign changes.",
+    "role": "Mobile attribution integration study",
+    "evidence": "A dated source conversation identifies the AppsFlyer and Google Ads setup topic.",
+    "limitations": "No SDK integration, live campaign creation, attribution events or spend are verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-opera-ios-appsflyer-google-ads-ui.svg",
+        "caption": "Campaign readiness — illustrative GUI concept using fictional data; not a verified app screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-ios-appsflyer-google-ads-workflow.svg",
+        "caption": "Campaign readiness — illustrative technical workflow; no production execution implied.",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
+    "id": "claude-opera-windows-xlsx-encryption-utility",
+    "title": "Windows XLSX Encryption Utility",
+    "category": "Desktop & Security",
+    "summary": "Workbook-protection utility study centered on RSA key management.",
+    "stack": [
+      "Windows",
+      "XLSX",
+      "RSA key management",
+      "Encryption design"
+    ],
+    "stage": "Exploration",
+    "featured": false,
+    "challenge": "Plan a safe owner-authorized workflow for protecting and restoring spreadsheet files.",
+    "approach": "Illustrate local file selection, key selection, protection and recovery verification. A real implementation would need authenticated encryption, key custody and round-trip tests.",
+    "role": "Desktop security utility study",
+    "evidence": "A dated Claude conversation identifies XLSX encryption and RSA key management.",
+    "limitations": "No implementation, cryptographic audit, actual key material or successful recovery tests are verified.",
+    "visuals": [
+      {
+        "src": "/assets/case-studies/claude-opera-windows-xlsx-encryption-utility-ui.svg",
+        "caption": "Workbook protection — illustrative GUI concept using fictional data; not a verified app screenshot.",
+        "kind": "concept"
+      },
+      {
+        "src": "/assets/case-studies/claude-opera-windows-xlsx-encryption-utility-workflow.svg",
+        "caption": "Workbook protection — illustrative technical workflow; no production execution implied.",
+        "kind": "diagram"
+      }
+    ]
+  },
+  {
     "id": "apk-signing-assessment",
     "title": "Android APK Signing Assessment",
     "category": "Architecture & Audits",
